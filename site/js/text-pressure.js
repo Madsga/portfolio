@@ -87,6 +87,10 @@
       const cs = getComputedStyle(container);
       const w = container.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
       const saved = spans.map((s) => s.style.fontVariationSettings);
+      // Measure without transitions: the reduced-motion reset gives every element a .01ms one,
+      // and a size read mid-transition is the old size.
+      const measured = [title, ...spans];
+      measured.forEach((e) => e.style.setProperty('transition', 'none', 'important'));
       title.style.fontSize = '100px';
       title.style.justifyContent = 'flex-start';
       spans.forEach((s) => (s.style.fontVariationSettings = full));
@@ -94,6 +98,8 @@
       spans.forEach((s, i) => (s.style.fontVariationSettings = saved[i]));
       title.style.justifyContent = '';
       title.style.fontSize = Math.max(needed ? (100 * w) / needed : o.minFontSize, o.minFontSize) + 'px';
+      void title.offsetWidth; // settle the final size before transitions come back
+      measured.forEach((e) => e.style.removeProperty('transition'));
       wake();
     };
 
@@ -138,7 +144,8 @@
       let changed = false;
       spans.forEach((s, i) => {
         const c = centers[i];
-        let p = clamp01(1 - dist(mouse, c) / maxDist);
+        // With reduced motion there's no idle wave: rest evenly at the fitting pressure until the pointer arrives
+        let p = reduce.matches && !cursor.seen ? fp : clamp01(1 - dist(mouse, c) / maxDist);
         if (idling) {
           const resting = idlePressure(idleMode, (c.x - tr.left) / Math.max(tr.width, 1), clock, spread);
           p = resting + (p - resting) * engage;
