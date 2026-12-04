@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Second Look – Mads Buciek</title>
+<meta name="description" content="Second Look: a web app where a person supervises an AI agent that decides B2B returns and refunds, reviewing only what needs judgement.">
+<link rel="canonical" href="https://madsbuciek.com/second-look.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mads Buciek">
+<meta property="og:title" content="Second Look – Mads Buciek">
+<meta property="og:description" content="Second Look: a web app where a person supervises an AI agent that decides B2B returns and refunds, reviewing only what needs judgement.">
+<meta property="og:url" content="https://madsbuciek.com/second-look.html">
+<meta property="og:image" content="https://madsbuciek.com/img/share/second-look.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="bg-look-bg font-inter tracking-[-.02em] text-look-ink [--focus:var(--color-look-ink)]">
+
+<header class="absolute inset-x-0 top-0 z-5 flex items-center justify-between gap-4 px-gut py-5 text-[1rem] font-semibold">
+  <a class="underline-offset-[.25em] hover:underline" href="index.html">Mads Buciek</a>
+  <a class="underline-offset-[.25em] hover:underline" href="index.html#work">All work</a>
+</header>
+
+<main>
+  <!-- Hero: the agent's morning as 48 squares, sorted the way the queue sorts them -->
+  <section class="flex min-h-svh flex-col overflow-clip pt-28">
+    <div class="wrap">
+      <p class="flex items-center gap-3 text-[1.5rem] leading-none font-bold tracking-[-.04em]">
+        <svg class="size-6 flex-none" viewBox="0 0 6 6" shape-rendering="crispEdges" aria-hidden="true" fill="currentColor"><path d="M0 0h6v1H0zM0 5h6v1H0zM0 1h1v4H0zM5 1h1v4H5zM2 2h2v2H2z"/></svg>
+        second look
+      </p>
+      <p class="mt-2 text-note text-look-muted">AI returns supervision, web app concept</p>
+      <h1 class="mt-10 max-w-[13ch] text-[clamp(2.75rem,7.4vw,6.75rem)] leading-[.98] font-bold tracking-[-.055em]">The agent made 48 decisions by 09:00. Four need a human.</h1>
+      <p class="mt-7 max-w-[36rem] text-lede text-look-body">Second Look is where a person supervises an AI agent that decides B2B returns and refunds. It shows the few decisions worth checking first, explains why the agent is unsure, approves the routine ones as a group, and asks for a reason before anyone overrules the agent.</p>
+      <a class="mt-8 inline-flex min-h-12 items-center gap-3 bg-look-ink px-6 font-medium text-white transition-colors duration-150 hover:bg-[#333] [--focus:var(--color-look-ink)]" href="https://seconlook.madsbuciek.com/" target="_blank" rel="noopener">Open the live prototype <span aria-hidden="true">↗</span></a>
+
+      <figure class="mt-[clamp(3rem,7vw,5rem)]">
+        <div class="grid grid-cols-12 gap-[3px] sm:grid-cols-[repeat(24,minmax(0,1fr))]" id="grid" role="img" aria-label="48 decisions: 4 high risk, 6 medium risk and 38 low risk, of which 3 are held back."></div>
+        <figcaption class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-note text-look-muted *:before:mr-2 *:before:inline-block *:before:size-3 *:before:align-[-.1em] *:before:content-['']">
+          <span class="before:bg-look-high"><b class="font-semibold text-look-ink">4 high risk</b>, in the headline</span>
+          <span class="before:bg-look-medium"><b class="font-semibold text-look-ink">6 medium risk</b>, listed below it</span>
+          <span class="before:bg-look-low"><b class="font-semibold text-look-ink">35 low risk</b>, approved as a group</span>
+          <span class="before:bg-look-low before:outline-2 before:-outline-offset-2 before:outline-look-ink"><b class="font-semibold text-look-ink">3 held back</b>, they look different</span>
+        </figcaption>
+      </figure>
+    </div>
+    <img class="mx-auto mt-[clamp(2.5rem,6vw,4rem)] w-[min(100%_-_2*var(--spacing-gut),76rem)] shadow-[0_30px_80px_rgba(0,0,0,.18)]" src="img/secondlook/queue.jpg" alt="Review queue: “4 decisions need a second look.” Four high-risk rows with confidence between 49% and 61%, two medium-risk rows, a mint card for 38 standard low-risk returns, and tiles for 94% agreed with the agent and 1 override today." width="2400" height="1800">
+  </section>
+
+  <section class="py-sec">
+    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
+      <div class="space-y-5">
+        <h2 class="max-w-[17ch] text-h2 font-bold text-balance">Checking every decision defeats the point of the agent</h2>
+        <p class="max-w-xl text-lede text-look-body">An agent that decides returns on its own saves a team hours, until it gets an expensive one wrong. Reviewing all 48 decisions a morning would undo the saving; reviewing none hands the agent the company’s money. Second Look is designed for the space between: review by exception.</p>
+      </div>
+      <dl class="grid grid-cols-[7.5rem_1fr] gap-x-6 gap-y-[.9rem] border-t-2 border-look-ink pt-5 [&>dd]:text-look-body [&>dt]:font-semibold">
+        <dt>Role</dt><dd>Product designer: concept, UX, UI and the build specification</dd>
+        <dt>Platform</dt><dd>Desktop web app, a desk tool for a returns team</dd>
+        <dt>Year</dt><dd>2026</dd>
+        <dt>Prototype</dt><dd><a class="text-look-ink underline underline-offset-[.2em]" href="https://seconlook.madsbuciek.com/" target="_blank" rel="noopener">Live, with seeded sample data</a></dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="pb-sec">
+    <div class="wrap">
+      <h2 class="max-w-[20ch] text-h2 font-bold text-balance">One reviewer, one agent, both in plain sight</h2>
+      <div class="mt-10 grid gap-4 md:grid-cols-2 *:bg-white *:p-6 [&_h3]:mt-4 [&_h3]:text-[1.25rem] [&_h3]:font-semibold [&_p]:mt-2 [&_p]:text-look-body">
+        <div>
+          <span class="grid size-10 place-items-center bg-look-people text-note font-bold" aria-hidden="true">SL</span>
+          <h3>The reviewer</h3>
+          <p>Sara Lund works in returns for a Nordic aftersales team. She checks the few decisions that need judgement, approves routine ones as a group, and overrides with a reason.</p>
+        </div>
+        <div>
+          <span class="grid size-10 place-items-center bg-look-medium text-note font-bold" aria-hidden="true">AI</span>
+          <h3>Returns agent v3</h3>
+          <p>Decides each return with a confidence score, a risk level and a list of checks. It is always called “the agent”, never anything grander, and it appears in the audit trail as an actor in its own right.</p>
+        </div>
+      </div>
+      <p class="mt-5 max-w-[42rem] text-note text-look-muted">The names, companies, amounts and rules are placeholders. The agent is seeded data, not a live model, so every number in the prototype adds up.</p>
+    </div>
+  </section>
+
+  <!-- The five screens -->
+  <section class="border-t border-dashed border-look-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="text-note font-medium text-look-muted">Review queue</span><h3 class="mt-[.6rem] text-h3 font-bold tracking-[-.04em] text-balance">The headline is the number that needs you</h3></div>
+        <div class="space-y-[.9rem] text-look-body">
+          <p>The queue answers “what needs me?” in one glance. The headline counts only the unreviewed high-risk decisions, and it says “Nothing needs a second look.” when that reaches zero. Within each group, the lowest confidence comes first, then the highest amount.</p>
+          <p>The 38 routine returns sit behind one card instead of 38 rows.</p>
+        </div>
+      </div>
+      <div class="overflow-x-auto" tabindex="0" role="region" aria-label="How risk is decided">
+        <table class="w-full min-w-[40rem] bg-white text-note [&_:is(th,td)]:border-b [&_:is(th,td)]:border-dashed [&_:is(th,td)]:border-look-line [&_:is(th,td)]:px-4 [&_:is(th,td)]:py-[.85rem] [&_:is(th,td)]:text-left [&_:is(th,td)]:align-top [&_td]:text-look-body [&_tbody_th]:font-semibold [&_thead_th]:font-medium [&_thead_th]:text-look-muted">
+          <thead><tr><th>Risk</th><th>Rule, first match wins</th><th>Today</th></tr></thead>
+          <tbody>
+            <tr><th><span class="mr-2 inline-block size-3 bg-look-high align-[-.1em]" aria-hidden="true"></span>High</th><td>Confidence below 70%, or €1,000 or more with any check unclear or failed</td><td>4 decisions, €9,340</td></tr>
+            <tr><th><span class="mr-2 inline-block size-3 bg-look-medium align-[-.1em]" aria-hidden="true"></span>Medium</th><td>Confidence 70–84%, or €500 or more, or any warning</td><td>6 decisions, €3,870</td></tr>
+            <tr><th><span class="mr-2 inline-block size-3 bg-look-low align-[-.1em]" aria-hidden="true"></span>Low</th><td>Confidence 85% or more, under €200, every check passed</td><td>38 decisions, €3,940</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-dashed border-look-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="text-note font-medium text-look-muted">Decision detail</span><h3 class="mt-[.6rem] text-h3 font-bold tracking-[-.04em] text-balance">Why the agent is unsure, next to the evidence</h3></div>
+        <div class="space-y-[.9rem] text-look-body">
+          <p>A confidence score alone tells the reviewer nothing to act on. So the detail leads with the reason in plain language, and what the agent did anyway, then lists every check it ran with the customer’s photo beside them.</p>
+          <p>Each check shows a symbol and a word as well as a colour: unclear, passed, or a warning such as “1 earlier return”.</p>
+        </div>
+      </div>
+      <img class="w-full shadow-[0_30px_80px_rgba(0,0,0,.18)]" src="img/secondlook/detail.jpg" alt="Decision detail for Nordic Fleet Supply: €3,200, 54% confidence, high risk. The reason says the photo does not clearly show the damage but the return was approved because the order is inside the return window. Four checks: photo unclear, return window passed, serial number passed, one earlier return." width="2400" height="1800" loading="lazy">
+    </div>
+  </section>
+
+  <section class="border-t border-dashed border-look-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="text-note font-medium text-look-muted">Override</span><h3 class="mt-[.6rem] text-h3 font-bold tracking-[-.04em] text-balance">Overruling the agent is deliberate, reasoned and logged</h3></div>
+        <div class="space-y-[.9rem] text-look-body">
+          <p>The sheet opens over the decision so the evidence stays in view. No outcome is preselected, the reason is required (10 to 140 characters, with a live counter), and the button stays disabled until both are in place.</p>
+          <p>Red appears here and nowhere else in the product, so it only ever means one thing.</p>
+        </div>
+      </div>
+      <img class="w-full shadow-[0_30px_80px_rgba(0,0,0,.18)]" src="img/secondlook/override.jpg" alt="Override sheet over the decision detail: three outcomes (reject the return, approve with a partial refund, ask the customer for a new photo), none selected, an empty required reason field counting 0 of 140, and a disabled Override decision button." width="2400" height="1800" loading="lazy">
+    </div>
+  </section>
+
+  <section class="border-t border-dashed border-look-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="text-note font-medium text-look-muted">Bulk approve</span><h3 class="mt-[.6rem] text-h3 font-bold tracking-[-.04em] text-balance">Fast for the routine, without approving the unusual by accident</h3></div>
+        <div class="space-y-[.9rem] text-look-body">
+          <p>Three of the 38 low-risk returns look different from the rest: an amount well above the group average, a photo of another product category, a customer with two other returns this week. They are held back, and each one joins the approval only if the reviewer switches it on.</p>
+          <p>The button always names what it will do: “Approve 35 decisions · €3,610”. Switch an exception on and it updates.</p>
+        </div>
+      </div>
+      <img class="w-full shadow-[0_30px_80px_rgba(0,0,0,.18)]" src="img/secondlook/bulk.jpg" alt="Bulk approve: 35 ready to approve for €3,610 and 3 held back for €330. Three exceptions with their reasons and switches set to off, four sample rows from the 35, and the button Approve 35 decisions · €3,610." width="2400" height="1800" loading="lazy">
+    </div>
+  </section>
+
+  <section class="border-t border-dashed border-look-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="text-note font-medium text-look-muted">Audit trail</span><h3 class="mt-[.6rem] text-h3 font-bold tracking-[-.04em] text-balance">Who decided, and why, for every line</h3></div>
+        <div class="space-y-[.9rem] text-look-body">
+          <p>Every keep, override and group approval writes exactly one entry, with the reason. People and the agent share the list, told apart by avatar and name, and either can be filtered out. The filtered list exports as CSV.</p>
+          <p>The queue’s “agreed with agent” and “overrides today” tiles are calculated from this log, so they can never disagree with it.</p>
+        </div>
+      </div>
+      <img class="w-full shadow-[0_30px_80px_rgba(0,0,0,.18)]" src="img/secondlook/audit.jpg" alt="Audit trail: “Everything that happened today.” Filters for everyone, people and agent, an Export CSV button, and seven of 61 entries, newest first, each with actor, action, decision, reason, amount and time." width="2400" height="1800" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Visual language -->
+  <section class="border-t border-dashed border-look-line py-sec">
+    <div class="wrap">
+      <div class="grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <h2 class="max-w-[16ch] text-h2 font-bold text-balance">A grey page where colour always means something</h2>
+        <p class="text-look-body">A calm grey ground, square corners everywhere, large tightly tracked headlines and small pixel icons. Colour is scarce, so a reviewer can learn it once and read it everywhere. It is never the only signal: risk is also written out, and checks carry a symbol and a word.</p>
+      </div>
+      <ul class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6 [&_b]:block [&_b]:font-semibold [&_span]:text-note [&_span]:text-look-body [&_i]:mb-3 [&_i]:block [&_i]:h-20">
+        <li><i class="bg-look-high"></i><b>Orange</b><span>High risk</span></li>
+        <li><i class="bg-look-medium"></i><b>Lime</b><span>Medium risk, warnings, the agent</span></li>
+        <li><i class="bg-look-low"></i><b>Mint</b><span>Low risk, passed, ready</span></li>
+        <li><i class="bg-look-people"></i><b>Periwinkle</b><span>People, agreement</span></li>
+        <li><i class="bg-look-pink"></i><b>Pink</b><span>Risk tile, overrides</span></li>
+        <li><i class="bg-look-danger"></i><b>Red</b><span>The override button, only</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pb-sec">
+    <div class="wrap">
+      <h2 class="max-w-[20ch] text-h2 font-bold text-balance">Seven decisions, and what each one costs</h2>
+      <div class="mt-10 overflow-x-auto" tabindex="0" role="region" aria-label="Design decisions and trade-offs">
+        <table class="w-full min-w-[44rem] bg-white text-note [&_:is(th,td)]:border-b [&_:is(th,td)]:border-dashed [&_:is(th,td)]:border-look-line [&_:is(th,td)]:px-4 [&_:is(th,td)]:py-[.9rem] [&_:is(th,td)]:text-left [&_:is(th,td)]:align-top [&_td]:text-look-body [&_tbody_th]:font-semibold [&_thead_th]:font-medium [&_thead_th]:text-look-muted">
+          <thead><tr><th>Decision</th><th>Why</th><th>Trade-off</th></tr></thead>
+          <tbody>
+            <tr><th>Show the four high-risk decisions first</th><td>The reviewer’s time goes where the agent is least sure and the money is largest</td><td>Medium-risk decisions are one scroll away, outside the headline</td></tr>
+            <tr><th>Explain the uncertainty in words</th><td>A percentage alone gives the reviewer nothing to check</td><td>Every decision needs a readable reason, not just a score</td></tr>
+            <tr><th>Approve routine work as one group</th><td>38 near-identical rows invite rubber-stamping anyway</td><td>The group hides detail, so it shows a sample and the full count</td></tr>
+            <tr><th>Hold exceptions back, switched off</th><td>Bulk speed should never sweep in the unusual</td><td>Three extra decisions to make before approving the group</td></tr>
+            <tr><th>Require a reason to override</th><td>An override without a reason cannot teach anyone anything</td><td>Overriding takes longer, which is the point</td></tr>
+            <tr><th>Preselect nothing in the override</th><td>The choice has to be deliberate</td><td>One more click than a sensible default</td></tr>
+            <tr><th>Derive every number from the log</th><td>Counts, totals and stats can never disagree across screens</td><td>Every action must go through one place that writes the entry</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-sec">
+    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
+      <div class="space-y-5">
+        <h2 class="max-w-[18ch] text-h2 font-bold text-balance">Specified so the build could not drift from the design</h2>
+        <p class="max-w-xl text-lede text-look-body">The design went to the build as one handover: product rules, seed data whose totals add up on every screen, a component inventory, states for every screen and acceptance criteria. Where the boards and the document disagree, the boards win for looks and the document wins for behaviour.</p>
+      </div>
+      <ul class="*:flex *:gap-3 *:border-b *:border-dashed *:border-look-line *:py-[.8rem] *:text-look-body *:before:mt-[.3rem] *:before:size-3 *:before:flex-none *:before:bg-look-low *:before:content-['']">
+        <li>Rules in one module, so thresholds change without touching the UI</li>
+        <li>Seed totals checked by a test: 4 / 6 / 38 decisions, 94% agreement, 1 override</li>
+        <li>Every write action leaves exactly one audit entry, with Undo where it can be reversed</li>
+        <li>Keyboard access, a visible focus ring and status never shown by colour alone, checked with axe on every screen</li>
+        <li>Copy in one file: verbs on buttons, counts and amounts next to every bulk action, errors that don’t blame</li>
+      </ul>
+    </div>
+  </section>
+
+  <a class="group block bg-steady-bg px-gut py-[clamp(3rem,8vw,6rem)] font-manrope text-steady-ink" href="steady.html">
+    <span class="mb-3 block font-semibold opacity-80">Next case</span>
+    <strong class="block text-next font-extrabold transition-transform duration-300 ease-[ease] group-hover:translate-x-[.15em]">Steady</strong>
+  </a>
+</main>
+
+<!-- Footer: the hero turned upside down. Cobalt ground, the volt question and button on top, and the name
+     full-bleed along the bottom, stretched tall and cropped at the bottom edge (--foot-name-h, set below). -->
+<footer class="relative overflow-clip bg-hero-bg text-hero-name">
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-6 px-gut pt-[clamp(3rem,7vw,6rem)] pb-[max(2.2vw,1.25rem)]">
+    <p class="max-w-[20em] font-inter text-[clamp(1.375rem,2.6vw,3rem)] leading-[1.12] tracking-[-.035em] text-volt">Working on a product that has outgrown its first design?</p>
+    <a class="inline-block rounded-full bg-volt px-[1.4em] py-[.7em] font-display text-[clamp(1.25rem,2.2vw,2rem)] font-extrabold text-hero-bg transition-transform duration-200 hover:scale-104 hover:-rotate-3" href="mailto:hello@madsbuciek.com">Say hello!</a>
+  </div>
+  <div class="relative h-(--foot-name-h,24.5vw)" data-foot-name>
+    <p class="absolute inset-x-0 bottom-0 flex origin-bottom justify-between font-display leading-none whitespace-nowrap uppercase select-none" data-text-pressure>Mads Buciek</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/text-pressure.js"></script>
+<script>
+(() => {
+  // The 48 decisions in queue order: high, medium, then low with the 3 held back at the end.
+  // They arrive once, in the order the agent made them, then the colours settle; reduced motion shows them settled.
+  const grid = document.getElementById('grid');
+  const kinds = [...Array(4).fill('high'), ...Array(6).fill('medium'), ...Array(35).fill('low'), ...Array(3).fill('held')];
+  const cls = {
+    high: 'bg-look-high',
+    medium: 'bg-look-medium',
+    low: 'bg-look-low',
+    held: 'bg-look-low outline-2 -outline-offset-2 outline-look-ink'
+  };
+  const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cells = kinds.map((k) => {
+    const c = document.createElement('i');
+    c.className = 'aspect-square transition-colors duration-500 ' + (motion ? 'bg-look-line' : cls[k]);
+    c.dataset.kind = k;
+    grid.append(c);
+    return c;
+  });
+  if (motion) {
+    // A fixed shuffle so the arrival order looks like a morning's work, not a sort
+    const order = cells.map((c, i) => [c, (i * 29) % 48]).sort((a, b) => a[1] - b[1]).map(([c]) => c);
+    order.forEach((c, i) => setTimeout(() => (c.className = 'aspect-square transition-colors duration-500 ' + cls[c.dataset.kind]), 400 + i * 28));
+  }
+})();
+</script>
+</body>
+</html>

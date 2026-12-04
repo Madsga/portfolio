@@ -121,6 +121,20 @@
   --color-steady-sage: #7FB08A;
   --color-steady-track: #4A5163;
 
+  /* Second Look: grey page, colour only where it means something */
+  --color-look-bg: #E6E6E6;
+  --color-look-ink: #111111;
+  --color-look-body: #444444;
+  --color-look-muted: #595959;
+  --color-look-line: #CFCFCF;
+  --color-look-high: #FF7A00;
+  --color-look-medium: #ECFF6B;
+  --color-look-low: #A6E6A0;
+  --color-look-people: #7B86FF;
+  --color-look-pink: #FFA6E6;
+  --color-look-sky: #A9C0FF;
+  --color-look-danger: #C8321A;
+
   /* Toast */
   --color-toast: #111827;
 
