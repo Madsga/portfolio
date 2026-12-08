@@ -10,23 +10,8 @@
   const tags = (li) => li.dataset.tags.split(/\s+/);
   const ease = { wipe: 'cubic-bezier(.7,0,.2,1)', rise: 'cubic-bezier(.2,.8,.2,1)' };
 
-  // Title letters rise one after another (CSS reads --i); the count runs up beside them.
+  // Title letters rise one after another (CSS reads --i)
   document.querySelectorAll('[data-work-title] [data-letter]').forEach((l, i) => l.style.setProperty('--i', i));
-  const count = document.querySelector('[data-work-count]');
-  if (count) {
-    const to = items.length;
-    if (reduce.matches) count.textContent = pad(to);
-    else {
-      const t0 = performance.now();
-      const step = (now) => {
-        const k = Math.min(1, (now - t0) / 1400);
-        count.textContent = pad(Math.round(to * (1 - (1 - k) ** 3)));
-        if (k < 1) requestAnimationFrame(step);
-      };
-      count.textContent = '00';
-      requestAnimationFrame(step);
-    }
-  }
 
   // Rows rise in as they enter, staggered within each batch.
   const io = new IntersectionObserver((entries) => {
