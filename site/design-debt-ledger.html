@@ -54,14 +54,14 @@
       <div class="space-y-5">
         <h2 class="max-w-[16ch] text-h2 font-extrabold text-balance">A planning page first, a backlog second</h2>
         <p class="max-w-xl text-lede text-ddl-mute">Most design debt tools start where the designer works: a list of issues. I started where the decision is made, the quarterly planning meeting, and worked backwards to what the design lead needs to bring into that room.</p>
-        <p class="max-w-xl text-ddl-mute">I designed it end to end: problem framing, a debt item model, four screens with every empty, loading and error state, and a coded prototype running on sample data for a fictional invoicing company. Nobody outside the project has used it yet, so this page says where the design rests on evidence and where it rests on my judgement.</p>
+        <p class="max-w-xl text-ddl-mute">I designed it end to end: problem framing, a debt item model, four screens with every empty, loading and error state, and a coded prototype running on sample data for a fictional invoicing company. This page says where the design rests on evidence and where it rests on my judgement.</p>
       </div>
       <dl class="grid grid-cols-[7.5rem_1fr] gap-x-6 gap-y-[.9rem] border-t-2 border-ddl-band pt-5 [&>dd]:text-ddl-mute [&>dt]:font-bold">
         <dt>Role</dt><dd>Sole product designer</dd>
         <dt>Scope</dt><dd>4 screens, 12 designed states</dd>
         <dt>Users</dt><dd>Design leads, and the PM who plans the quarter</dd>
         <dt>Year</dt><dd>2026</dd>
-        <dt>Status</dt><dd>Live prototype on sample data, <a class="text-ddl-acc underline underline-offset-[.2em]" href="#validation">not yet tested with users</a></dd>
+        <dt>Status</dt><dd><a class="text-ddl-acc underline underline-offset-[.2em]" href="https://designdebtledger.madsbuciek.com/" target="_blank" rel="noopener">Live prototype</a> on sample data</dd>
       </dl>
     </div>
   </section>
@@ -184,7 +184,7 @@
           <p><strong>The choice.</strong> The app opens on a one-page summary for the next planning meeting, not on the backlog. Four figures give the cost of the top five items today: 513 support tickets a quarter, about 140 hours a month of user time lost, €28k a quarter at risk, and about 14 sprint-weeks to fix all of them.</p>
           <p>Each card repeats that logic for one item: a cost-today box with three measures, a line on what fixing it unlocks on the roadmap, and an effort size.</p>
           <p><strong>The picking panel.</strong> Ticking “Plan for Q1” adds a card to a panel that shows capacity (5 of 8 sprint-weeks for three picks), the totals if they ship, and a warning when a pick would overrun: adding the settings fix would take the team to 11 of 8. The PM’s question is what fits, so the screen answers it. Copy share link and Export PDF cover the PM who reads it away from the app.</p>
-          <div class="why"><span class="tag bg-ddl-accs text-ddl-acc">Adjacent evidence</span> for framing debt in business terms. <span class="tag bg-ddl-amberbg text-ddl-amber">Hypothesis</span> that a one-page summary with a live capacity panel convinces a PM better than a list. That is what the validation plan tests first.</div>
+          <div class="why"><span class="tag bg-ddl-accs text-ddl-acc">Adjacent evidence</span> for framing debt in business terms. <span class="tag bg-ddl-amberbg text-ddl-amber">Hypothesis</span> that a one-page summary with a live capacity panel convinces a PM better than a list.</div>
         </div>
         <div class="grid gap-6 sm:grid-cols-2 *:min-w-0">
           <figure><img src="img/ddl/card.jpg" width="1176" height="910" alt="A ranked card for “Error messages that don’t say how to fix the problem”: 212 support tickets a quarter, 9% leave after a failed card payment, 31 hours a month of support time, what fixing it unlocks, effort M about 3 weeks, and a ticked Plan for Q1 checkbox." loading="lazy"><figcaption>Each card states the cost today, what the fix unlocks and the effort.</figcaption></figure>
@@ -220,7 +220,7 @@
           <p>Impact counts double so that a small fix to something trivial can’t outrank a medium fix to something that hurts.</p>
           <p><strong>Why not RICE.</strong> Two of its four factors are already in the item: reach is the “where it appears” count and the ticket tiebreak, and confidence is handled by not ranking items without evidence. Two visible criteria also follow NN/g’s advice that matrices get hard to read past two.</p>
           <p><strong>Chart and table together.</strong> An optional 3×3 chart with numbered markers matching the rank sits beside the table. The chart shows clusters; the table gives the exact order and works with a screen reader.</p>
-          <div class="why"><span class="tag bg-ddl-greenbg text-ddl-green">Moderate</span> for ranking on value against effort. <span class="tag bg-ddl-coralbg text-ddl-coral">Weak</span> for the specific weights, which are my judgement. A sensitivity check is in the plan below.</div>
+          <div class="why"><span class="tag bg-ddl-greenbg text-ddl-green">Moderate</span> for ranking on value against effort. <span class="tag bg-ddl-coralbg text-ddl-coral">Weak</span> for the specific weights, which are my judgement.</div>
         </div>
         <div class="grid gap-6">
           <!-- The rule applied to the nine items on the chart; the bar is the score out of 5 -->
@@ -297,34 +297,8 @@
     </div>
   </section>
 
-  <section class="bg-ddl-bg py-sec" id="validation">
-    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
-      <div>
-        <h2 class="max-w-[16ch] text-h2 font-extrabold text-balance">What isn’t proven yet, and how I’ll test it</h2>
-        <p class="mt-6 max-w-xl border-l-4 border-ddl-amber pl-4 text-ddl-ink">No testing has been done yet. The Planning summary hasn’t been shown to product people, so nothing on this page is a finding about how they react.</p>
-        <p class="mt-6 max-w-xl text-ddl-mute">These are design rationale or hypotheses, not findings:</p>
-        <ul class="mt-3 max-w-xl list-disc space-y-2 pl-5 text-ddl-mute marker:text-ddl-amber">
-          <li>That a one-page summary in business units convinces a PM better than a ranked list.</li>
-          <li>That the live capacity panel speeds up the decision.</li>
-          <li>That the ranking weights produce an order a product team accepts.</li>
-          <li>That requiring evidence before ranking doesn’t make logging feel like paperwork.</li>
-          <li>That before-and-after results keep funding going.</li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="text-[1.25rem] font-bold">Planned test of the summary</h3>
-        <ol class="mt-5 grid gap-3 [counter-reset:p] [&>li]:relative [&>li]:rounded-2xl [&>li]:bg-white [&>li]:py-4 [&>li]:pr-5 [&>li]:pl-16 [&>li]:text-ddl-mute [&>li]:[counter-increment:p] [&>li]:before:absolute [&>li]:before:top-4 [&>li]:before:left-4 [&>li]:before:grid [&>li]:before:size-8 [&>li]:before:place-items-center [&>li]:before:rounded-lg [&>li]:before:bg-ddl-acc [&>li]:before:text-note [&>li]:before:font-extrabold [&>li]:before:text-white [&>li]:before:content-[counter(p)] [&_strong]:text-ddl-ink">
-          <li><strong>Who.</strong> Two or three product managers or leads in B2B software who plan a quarter. 30 minutes each, remote, with the live prototype.</li>
-          <li><strong>Task.</strong> “You have 8 sprint-weeks next quarter. Here is the design team’s summary. What would you fund, and what would you need to know first?”</li>
-          <li><strong>What I’ll note.</strong> Which items they pick, which numbers they quote back, what they question or don’t believe, and whether “Fixing it unlocks” or the cost figures carried the decision.</li>
-          <li><strong>A plain list to compare.</strong> Show the same items as a ranked list and ask which they would rather receive before a planning meeting, and why.</li>
-          <li><strong>Weights check.</strong> Re-rank the items with impact counted once and three times, and see whether the top five changes enough to matter.</li>
-        </ol>
-      </div>
-    </div>
-  </section>
 
-  <section class="py-sec">
+  <section class="bg-ddl-bg py-sec">
     <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
       <div class="space-y-5">
         <h2 class="max-w-[16ch] text-h2 font-extrabold text-balance">Starting from the meeting changed the product</h2>
@@ -334,7 +308,6 @@
       <div>
         <h3 class="text-[1.25rem] font-bold">Next steps</h3>
         <ul class="mt-4 *:flex *:gap-3 *:border-b *:border-ddl-line *:py-[.8rem] *:text-ddl-mute *:before:mt-[.45rem] *:before:size-2.5 *:before:flex-none *:before:rounded-full *:before:bg-ddl-acc *:before:content-['']">
-          <li>Run the summary test with two or three product people and add what convinced them here.</li>
           <li>Show how each cost figure is calculated, on hover and in the PDF export.</li>
           <li>Design intake from where debt already lives: a Jira label, a support tag, a spreadsheet import.</li>
           <li>Build the key screens as a Figma prototype alongside the coded one.</li>
@@ -344,7 +317,7 @@
     </div>
   </section>
 
-  <section class="border-t border-ddl-line py-band">
+  <section class="py-band">
     <div class="wrap">
       <h2 class="text-[1.25rem] font-bold">Sources</h2>
       <ol class="mt-5 list-decimal columns-1 gap-10 pl-5 text-note text-ddl-mute md:columns-2 *:mb-2 *:break-inside-avoid [&_a]:text-ddl-acc [&_a]:underline [&_a]:underline-offset-[.2em]">
