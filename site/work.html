@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>All work – Mads Buciek</title>
+<meta name="description" content="Every project by Mads Buciek, senior product designer: web apps, iOS apps, redesigns and daily practice.">
+<link rel="canonical" href="https://madsbuciek.com/work.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mads Buciek">
+<meta property="og:title" content="All work – Mads Buciek">
+<meta property="og:description" content="Every project by Mads Buciek, senior product designer: web apps, iOS apps, redesigns and daily practice.">
+<meta property="og:url" content="https://madsbuciek.com/work.html">
+<meta property="og:image" content="https://madsbuciek.com/img/share/work.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<!-- Rows wait below the fold and rise in as they scroll into view; without motion (or script) they simply show -->
+<script>matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.add('wi-motion')</script>
+</head>
+<body class="bg-hero-bg font-display text-hero-name [--focus:var(--color-volt)]">
+
+<header class="absolute inset-x-0 top-0 z-25 flex items-center justify-between gap-4 px-gut py-5 font-inter text-[1rem] font-semibold">
+  <a class="underline-offset-[.25em] hover:underline" href="index.html">Mads Buciek</a>
+  <nav class="flex gap-7" aria-label="Main">
+    <a class="underline-offset-[.25em] hover:underline" href="index.html#work">Selected work</a>
+    <a class="underline-offset-[.25em] hover:underline" href="mailto:hello@madsbuciek.com">Say hello</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Hero: the home page's cobalt and volt. The title is the name's treatment: letters that swell under the pointer
+       (js/text-pressure.js), rising in one by one on arrival. -->
+  <section class="px-gut pt-28 pb-[clamp(2.5rem,6vw,5rem)]">
+    <p class="flex justify-between gap-6 font-inter text-[clamp(1rem,1.3vw,1.25rem)] tracking-[-.02em] text-volt"><span>Index of work</span><span><span class="tabular-nums" data-work-count>08</span> projects</span></p>
+    <div class="mt-[clamp(1.5rem,4vw,3rem)] overflow-clip" data-work-title>
+      <h1 class="flex justify-between leading-[.86] whitespace-nowrap uppercase select-none" data-text-pressure>All work</h1>
+    </div>
+    <p class="mt-[clamp(1.5rem,3vw,2.5rem)] max-w-[30em] font-inter text-[clamp(1.125rem,1.65vw,2.1rem)] leading-[1.25] tracking-[-.035em] text-volt">Every project in one place, newest first. The front page shows a selection; this is the whole index.</p>
+  </section>
+
+  <!-- Filters and view: sticky, so they stay at hand however long the index grows -->
+  <div class="sticky top-0 z-20 border-t border-white/15 bg-hero-bg/85 backdrop-blur-md">
+    <div class="flex items-center justify-between gap-4 px-gut py-3 font-inter text-note">
+      <div class="-my-1 flex min-w-0 gap-2 overflow-x-auto py-1 [scrollbar-width:none] *:shrink-0 *:cursor-pointer *:rounded-full *:border *:border-hero-name/30 *:px-4 *:py-1.5 *:transition-colors *:duration-200 *:hover:border-volt *:aria-pressed:border-volt *:aria-pressed:bg-volt *:aria-pressed:text-hero-bg [&_sup]:ml-1 [&_sup]:tabular-nums [&_sup]:opacity-70" role="group" aria-label="Show projects">
+        <button type="button" data-filter="all" aria-pressed="true">All<sup data-n></sup></button>
+        <button type="button" data-filter="web" aria-pressed="false">Web<sup data-n></sup></button>
+        <button type="button" data-filter="ios" aria-pressed="false">iOS<sup data-n></sup></button>
+        <button type="button" data-filter="ai" aria-pressed="false">AI<sup data-n></sup></button>
+        <button type="button" data-filter="redesign" aria-pressed="false">Redesigns<sup data-n></sup></button>
+        <button type="button" data-filter="practice" aria-pressed="false">Practice<sup data-n></sup></button>
+      </div>
+      <div class="flex shrink-0 gap-1 rounded-full border border-hero-name/30 p-1 *:cursor-pointer *:rounded-full *:px-3 *:py-1 *:transition-colors *:duration-200 *:aria-pressed:bg-hero-name *:aria-pressed:text-hero-bg" role="group" aria-label="Layout">
+        <button type="button" data-view-btn="list" aria-pressed="true">List</button>
+        <button type="button" data-view-btn="grid" aria-pressed="false">Grid</button>
+      </div>
+    </div>
+  </div>
+
+  <section aria-label="Projects" class="pb-sec">
+    <!-- To add a project: copy an <li>, give it the next number and its tags (web, ios, ai, redesign, practice),
+         its colours (--bg ground, --ink text, --acc number) and a 1200x900 preview in img/work/. -->
+    <ul class="work-list" data-work data-view="list">
+      <li class="work-item" data-tags="web" style="--bg:#0B4F4C;--ink:#FFFFFF;--acc:#9FE3DB">
+        <a class="work-link" href="design-debt-ledger.html">
+          <span class="work-no">08</span>
+          <span class="work-name"><span>Design Debt Ledger</span></span>
+          <span class="work-what">Design debt, ranked and priced for roadmap planning</span>
+          <span class="work-meta">Web app<br>Product concept</span>
+          <span class="work-thumb"><img src="img/work/design-debt-ledger.jpg" alt="" width="1200" height="900" loading="lazy"></span>
+        </a>
+      </li>
+      <li class="work-item" data-tags="web ai" style="--bg:#E6E6E6;--ink:#111111;--acc:#111111">
+        <a class="work-link" href="second-look.html">
+          <span class="work-no">07</span>
+          <span class="work-name"><span>Second Look</span></span>
+          <span class="work-what">Supervising an AI agent that decides B2B returns</span>
+          <span class="work-meta">Web app<br>Product concept</span>
+          <span class="work-thumb"><img src="img/work/second-look.jpg" alt="" width="1200" height="900" loading="lazy"></span>
+        </a>
+      </li>
+      <li class="work-item" data-tags="ios" style="--bg:#14161C;--ink:#ECE8E1;--acc:#8CC4F5">
+        <a class="work-link" href="steady.html">
+          <span class="work-no">06</span>
+          <span class="work-name"><span>Steady</span></span>
+          <span class="work-what">A training plan that bends around your week</span>
+          <span class="work-meta">iOS app<br>Product concept</span>
+          <span class="work-thumb"><img src="img/work/steady.jpg" alt="" width="1200" height="900" loading="lazy"></span>
+        </a>
+      </li>
+      <li class="work-item" data-tags="web" style="--bg:#0F1B2D;--ink:#E6EDF7;--acc:#F7C59F">
+        <a class="work-link" href="pulse.html">
+          <span class="work-no">05</span>
+          <span class="work-name"><span>Pulse</span></span>
+          <span class="work-what">Proving what a design system is worth</span>
+          <span class="work-meta">SaaS dashboard<br>Product concept</span>
+          <span class="work-thumb"><img src="img/work/pulse.jpg" alt="" width="1200" height="900" loading="lazy"></span>
+        </a>
+      </li>
+      <li class="work-item" data-tags="ios redesign" style="--bg:#F3F4F6;--ink:#111827;--acc:#D9001B">
+        <a class="work-link" href="ally.html">
+          <span class="work-no">04</span>
+          <span class="work-name"><span>Danfoss Ally</span></span>
+          <span class="work-what">A thermostat app, rebuilt around rooms</span>
+          <span class="work-meta">iOS and iPadOS<br>Concept redesign</span>
+          <span class="work-thumb"><img src="img/work/ally.jpg" alt="" width="1200" height="900" loading="lazy"></span>
+        </a>
+      </li>
+      <li class="work-item" data-tags="ios redesign" style="--bg:#0B4A55;--ink:#F1F5F5;--acc:#6FD6C8">
+        <a class="work-link" href="better-vq.html">
+          <span class="work-no">03</span>
+          <span class="work-name"><span>Better VQ</span></span>
+          <span class="work-what">Booking a time for airport check-in and security</span>
+          <span class="work-meta">iOS app<br>Redesign</span>
+          <span class="work-thumb"><img src="img/work/better-vq.jpg" alt="" width="1200" height="900" loading="lazy"></span>
+        </a>
+      </li>
+      <li class="work-item" data-tags="web ai" style="--bg:#17161B;--ink:#F5F1EC;--acc:#F56C14">
+        <a class="work-link" href="renovai.html">
+          <span class="work-no">02</span>
+          <span class="work-name"><span>RenovAI</span></span>
+          <span class="work-what">An AI renovation assistant that shows its reasoning</span>
+          <span class="work-meta">Web app<br>Product concept</span>
+          <span class="work-thumb"><img src="img/work/renovai.jpg" alt="" width="1200" height="900" loading="lazy"></span>
+        </a>
+      </li>
+      <li class="work-item" data-tags="web practice" style="--bg:#1A1814;--ink:#F2EEE6;--acc:#E07A3F">
+        <a class="work-link" href="30-days.html">
+          <span class="work-no">01</span>
+          <span class="work-name"><span>30 days</span></span>
+          <span class="work-what">A random photo, sixty minutes, one landing page a day</span>
+          <span class="work-meta">Landing pages<br>Daily practice</span>
+          <span class="work-thumb"><img src="img/work/30-days.jpg" alt="" width="1200" height="900" loading="lazy"></span>
+        </a>
+      </li>
+    </ul>
+    <p class="hidden px-gut py-16 font-inter text-volt" data-work-empty>Nothing tagged that yet.</p>
+  </section>
+</main>
+
+<!-- Follows the pointer over the list -->
+<div class="work-preview" aria-hidden="true" data-work-preview></div>
+
+<!-- Footer: the hero turned upside down. Cobalt ground, the volt question and button on top, and the name
+     full-bleed along the bottom, stretched tall and cropped at the bottom edge (--foot-name-h, set below). -->
+<footer class="relative overflow-clip border-t border-white/15 bg-hero-bg text-hero-name">
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-6 px-gut pt-[clamp(3rem,7vw,6rem)] pb-[max(2.2vw,1.25rem)]">
+    <p class="max-w-[20em] font-inter text-[clamp(1.375rem,2.6vw,3rem)] leading-[1.12] tracking-[-.035em] text-volt">Working on a product that has outgrown its first design?</p>
+    <a class="inline-block rounded-full bg-volt px-[1.4em] py-[.7em] font-display text-[clamp(1.25rem,2.2vw,2rem)] font-extrabold text-hero-bg transition-transform duration-200 hover:scale-104 hover:-rotate-3" href="mailto:hello@madsbuciek.com">Say hello!</a>
+  </div>
+  <div class="relative h-(--foot-name-h,24.5vw)" data-foot-name>
+    <p class="absolute inset-x-0 bottom-0 flex origin-bottom justify-between font-display leading-none whitespace-nowrap uppercase select-none" data-text-pressure>Mads Buciek</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/text-pressure.js"></script>
+<script src="js/work-index.js"></script>
+</body>
+</html>

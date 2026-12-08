@@ -225,6 +225,83 @@
   .text-pressure.snap [data-letter] { transition: transform .75s cubic-bezier(.3,1.8,.45,1); }
 }
 
+/* All work (work.html, js/work-index.js): one row per project on the cobalt ground. On hover a row wipes up
+   in its project's own colour (--bg, --ink, --acc on the <li>) and the name widens. The grid view reuses the
+   same markup as cards. html.wi-motion (set in the page head) holds rows back until they scroll in. */
+@layer components {
+  .work-list { --line: rgb(231 231 231 / .18); --wipe: cubic-bezier(.7, 0, .2, 1); --rise: cubic-bezier(.2, .8, .2, 1); }
+  .work-link {
+    position: relative; isolation: isolate; display: grid; grid-template-columns: 2.25rem minmax(0, 1fr);
+    gap: .35rem 1rem; align-items: baseline; padding: clamp(1.1rem, 2.2vw, 1.9rem) var(--spacing-gut);
+    color: var(--color-hero-name); transition: color .5s ease, opacity .5s ease;
+  }
+  @media (width >= 43.75rem) { .work-link { grid-template-columns: 4rem minmax(0, 1fr) 15rem; } }
+  .work-link::before {
+    content: ''; position: absolute; inset: 0; z-index: -1; background: var(--bg);
+    clip-path: inset(100% 0 0 0); transition: clip-path .75s var(--wipe);
+  }
+  .work-link::after {
+    content: ''; position: absolute; inset: 0 0 auto; height: 1px; background: var(--line);
+    transform-origin: left; transition: transform 1.4s var(--wipe);
+  }
+  .work-link:is(:hover, :focus-visible) { color: var(--ink); }
+  .work-link:is(:hover, :focus-visible)::before { clip-path: inset(0); }
+  .work-link:focus-visible { outline-offset: -4px; }
+  .work-list:has(.work-link:hover) .work-link:not(:hover) { opacity: .38; }
+
+  .work-no { align-self: start; padding-top: .55em; font: 600 var(--text-note)/1 var(--font-inter); font-variant-numeric: tabular-nums; color: var(--color-volt); transition: color .5s ease; }
+  .work-link:is(:hover, :focus-visible) .work-no { color: var(--acc); }
+  .work-name {
+    display: block; overflow: hidden; padding-block: .06em; font-family: var(--font-display);
+    font-size: clamp(2.25rem, 7.2vw, 7.25rem); line-height: .9; text-transform: uppercase;
+    font-variation-settings: 'wdth' 68, 'wght' 800; transition: font-variation-settings .9s var(--rise);
+  }
+  .work-name > span { display: inline-block; transition: translate 1.2s var(--rise) var(--d, 0s); }
+  .work-link:is(:hover, :focus-visible) .work-name { font-variation-settings: 'wdth' 100, 'wght' 900; }
+  .work-what, .work-meta { grid-column: 2; font-family: var(--font-inter); letter-spacing: -.02em; }
+  .work-what { max-width: 34rem; font-size: clamp(1rem, 1.3vw, 1.25rem); opacity: .78; }
+  .work-meta { font-size: var(--text-note); opacity: .62; }
+  @media (width >= 43.75rem) { .work-meta { grid-column: 3; grid-row: 1 / span 2; align-self: center; text-align: right; } }
+  .work-thumb { display: none; }
+  :is(.work-no, .work-what, .work-meta, .work-thumb) { transition-property: color, opacity, translate; transition-duration: .5s, .9s, .9s; transition-timing-function: ease, var(--rise), var(--rise); transition-delay: 0s, calc(var(--d, 0s) + .15s), calc(var(--d, 0s) + .15s); }
+
+  /* Grid view: the same rows as cards, image first */
+  .work-list[data-view='grid'] {
+    display: grid; gap: clamp(.75rem, 1.5vw, 1.25rem); padding: clamp(1rem, 2vw, 1.5rem) var(--spacing-gut) 0;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr));
+  }
+  .work-list[data-view='grid'] > li { overflow: hidden; border: 1px solid var(--line); border-radius: .6rem; }
+  .work-list[data-view='grid'] .work-link { height: 100%; align-content: start; grid-template-columns: 2.25rem minmax(0, 1fr); padding: 1rem 1rem 1.5rem; }
+  .work-list[data-view='grid'] .work-link::after { display: none; }
+  .work-list[data-view='grid'] .work-thumb { display: block; grid-column: 1 / -1; order: -1; margin-bottom: 1rem; aspect-ratio: 4 / 3; overflow: hidden; border-radius: .4rem; background: var(--bg); }
+  .work-list[data-view='grid'] .work-thumb img { width: 100%; height: 100%; object-fit: cover; transition: scale 1.2s var(--rise); }
+  .work-list[data-view='grid'] .work-link:is(:hover, :focus-visible) .work-thumb img { scale: 1.05; }
+  .work-list[data-view='grid'] .work-name { font-size: clamp(1.75rem, 2.6vw, 2.6rem); }
+  .work-list[data-view='grid'] .work-meta { grid-column: 2; grid-row: auto; text-align: left; }
+
+  /* Held back until the row scrolls in (.is-in), then they rise into place */
+  .wi-motion .work-item:not(.is-in) .work-name > span { translate: 0 110%; }
+  .wi-motion .work-item:not(.is-in) :is(.work-no, .work-what, .work-meta, .work-thumb) { opacity: 0; translate: 0 1rem; }
+  .wi-motion .work-item:not(.is-in) .work-link::after { transform: scaleX(0); }
+
+  /* The preview that follows the pointer in list view */
+  .work-preview {
+    position: fixed; top: 0; left: 0; z-index: 30; width: clamp(16rem, 27vw, 27rem); aspect-ratio: 4 / 3;
+    overflow: hidden; border-radius: .5rem; pointer-events: none; opacity: 0; scale: .5;
+    box-shadow: 0 40px 90px rgb(0 0 0 / .4); transition: opacity .35s ease, scale .7s cubic-bezier(.2, .8, .2, 1);
+  }
+  .work-preview.is-on { opacity: 1; scale: 1; }
+  .work-preview img {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    clip-path: inset(100% 0 0 0); scale: 1.18; transition: clip-path .7s cubic-bezier(.7, 0, .2, 1), scale 1.3s cubic-bezier(.2, .8, .2, 1);
+  }
+  .work-preview img.is-on { clip-path: inset(0); scale: 1; }
+
+  /* The hero title's letters rise in once, one after another */
+  .wi-motion [data-work-title] [data-letter] { animation: work-letter 1.3s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i, 0) * 70ms + .1s); }
+  @keyframes work-letter { from { translate: 0 105%; } }
+}
+
 /* Falling text (js/falling-text.js): words become pieces that drop into their bounds on hover. */
 @layer components {
   .falling-text__piece { display: inline-block; white-space: pre; }
