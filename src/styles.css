@@ -135,6 +135,24 @@
   --color-look-sky: #A9C0FF;
   --color-look-danger: #C8321A;
 
+  /* Design Debt Ledger: the prototype's teal, coral for cost */
+  --color-ddl-band: #0B4F4C;
+  --color-ddl-deep: #083B39;
+  --color-ddl-acc: #0E7470;
+  --color-ddl-accs: #DDF1EF;
+  --color-ddl-mint: #9FE3DB;
+  --color-ddl-foam: #D5ECEA;
+  --color-ddl-bg: #F2F7F7;
+  --color-ddl-ink: #10292B;
+  --color-ddl-mute: #476163;
+  --color-ddl-line: #D6E5E5;
+  --color-ddl-coral: #A23A1E;
+  --color-ddl-coralbg: #FFE6DF;
+  --color-ddl-amber: #7D4A00;
+  --color-ddl-amberbg: #FDF0D5;
+  --color-ddl-green: #1B6633;
+  --color-ddl-greenbg: #E4F3E8;
+
   /* Toast */
   --color-toast: #111827;
 

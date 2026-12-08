@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Design Debt Ledger – Mads Buciek</title>
+<meta name="description" content="Design Debt Ledger: a web app where a design team logs design debt with evidence and turns it into a ranked, costed case a product manager can plan a quarter with.">
+<link rel="canonical" href="https://madsbuciek.com/design-debt-ledger.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mads Buciek">
+<meta property="og:title" content="Design Debt Ledger – Mads Buciek">
+<meta property="og:description" content="Design Debt Ledger: a web app where a design team logs design debt with evidence and turns it into a ranked, costed case a product manager can plan a quarter with.">
+<meta property="og:url" content="https://madsbuciek.com/design-debt-ledger.html">
+<meta property="og:image" content="https://madsbuciek.com/img/share/design-debt-ledger.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="bg-white font-manrope text-ddl-ink [--focus:var(--color-ddl-acc)]">
+
+<header class="absolute inset-x-0 top-0 z-5 flex items-center justify-between gap-4 px-gut py-5 text-[1rem] font-semibold text-white [--focus:#fff]">
+  <a class="underline-offset-[.25em] hover:underline" href="index.html">Mads Buciek</a>
+  <a class="underline-offset-[.25em] hover:underline" href="index.html#work">All work</a>
+</header>
+
+<main>
+  <!-- Hero: the product's own planning summary, set into its teal band -->
+  <section class="overflow-clip bg-ddl-band pt-28 text-white [--focus:#fff]">
+    <div class="wrap">
+      <p class="flex items-center gap-3 text-[1.25rem] font-bold tracking-[-.01em]">
+        <svg class="size-9 flex-none" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#0E7470"/><path d="M9 11h14M9 16h9M9 21h5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+        Design Debt Ledger
+      </p>
+      <p class="mt-2 text-note text-ddl-mint">Design debt planning, web app concept</p>
+      <h1 class="mt-10 max-w-[16ch] text-[clamp(2.75rem,6.6vw,6rem)] leading-[1] font-extrabold tracking-[-.04em] text-balance">Giving design debt a place in roadmap planning</h1>
+      <p class="mt-7 max-w-[38rem] text-lede text-ddl-foam">Design teams know where their product is confusing or inconsistent, but those fixes rarely reach the roadmap. Design Debt Ledger is where a design team logs each problem with evidence and turns it into a ranked list, led by a one-page summary a product manager can say yes to.</p>
+      <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+        <a class="inline-flex min-h-12 items-center gap-3 rounded-xl bg-white px-6 font-bold text-ddl-band transition-colors duration-150 hover:bg-ddl-accs" href="https://designdebtledger.madsbuciek.com/" target="_blank" rel="noopener">Open the live prototype <span aria-hidden="true">↗</span></a>
+        <span class="max-w-[22rem] text-note text-ddl-mint">Brightline, its people and every number in the screens are fictional.</span>
+      </div>
+    </div>
+    <img class="mx-auto mt-[clamp(3rem,7vw,5rem)] w-[min(100%_-_2*var(--spacing-gut),76rem)] rounded-t-2xl shadow-[0_-1px_0_rgba(255,255,255,.2),0_30px_80px_rgba(0,0,0,.3)]" src="img/ddl/planning.jpg" alt="Planning summary for the Q1 2027 planning meeting: four cost figures (513 support tickets a quarter, about 140 hours a month of user time lost, €28k a quarter of revenue at risk, about 14 sprint-weeks to fix all five), then ranked cards with each item’s cost today, what fixing it unlocks, its effort and a Plan for Q1 checkbox." width="2400" height="1500">
+  </section>
+
+  <section class="py-sec">
+    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
+      <div class="space-y-5">
+        <h2 class="max-w-[16ch] text-h2 font-extrabold text-balance">A planning page first, a backlog second</h2>
+        <p class="max-w-xl text-lede text-ddl-mute">Most design debt tools start where the designer works: a list of issues. I started where the decision is made, the quarterly planning meeting, and worked backwards to what the design lead needs to bring into that room.</p>
+        <p class="max-w-xl text-ddl-mute">I designed it end to end: problem framing, a debt item model, four screens with every empty, loading and error state, and a coded prototype running on sample data for a fictional invoicing company. Nobody outside the project has used it yet, so this page says where the design rests on evidence and where it rests on my judgement.</p>
+      </div>
+      <dl class="grid grid-cols-[7.5rem_1fr] gap-x-6 gap-y-[.9rem] border-t-2 border-ddl-band pt-5 [&>dd]:text-ddl-mute [&>dt]:font-bold">
+        <dt>Role</dt><dd>Sole product designer</dd>
+        <dt>Scope</dt><dd>4 screens, 12 designed states</dd>
+        <dt>Users</dt><dd>Design leads, and the PM who plans the quarter</dd>
+        <dt>Year</dt><dd>2026</dd>
+        <dt>Status</dt><dd>Live prototype on sample data, <a class="text-ddl-acc underline underline-offset-[.2em]" href="#validation">not yet tested with users</a></dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="pb-sec">
+    <div class="wrap">
+      <h2 class="max-w-[22ch] text-h3 font-extrabold text-balance">Three decisions carry the design</h2>
+      <ol class="mt-8 grid gap-4 md:grid-cols-3 *:rounded-2xl *:bg-ddl-bg *:p-6 [&_h3]:text-[1.25rem] [&_h3]:leading-snug [&_h3]:font-bold [&_p]:mt-2 [&_p]:text-ddl-mute">
+        <li><h3>Lead with the PM’s page</h3><p>The Planning summary shows the top items in the units product already plans with: tickets, drop-off, hours and euros.</p></li>
+        <li><h3>Every item is a case, not a complaint</h3><p>An item can’t be ranked until it says what is wrong, where, what proves it and roughly what the fix costs.</p></li>
+        <li><h3>One ranking rule, said out loud</h3><p>User impact against effort, ties to the item with more support tickets. The rule is printed on the screen.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- The problem, in the product's coral: cost is the argument -->
+  <section class="bg-ddl-bg py-sec">
+    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)]">
+      <div class="space-y-5">
+        <h2 class="max-w-[18ch] text-h2 font-extrabold text-balance">Design debt loses to features because nobody can show what it costs</h2>
+        <p class="max-w-xl text-lede text-ddl-mute">“The settings page is confusing” is true and easy to agree with, and it still loses to a new feature every quarter. It usually lives in a spreadsheet or a Jira label, described in design terms, with no evidence of what it costs users or the business.</p>
+        <p class="max-w-xl text-ddl-mute">Nielsen Norman Group recommends tracking each UX debt issue with where it occurs, how often, who reported it and the effort to fix it, and presenting results in terms of user and business value (Kaley, 2018). There is little research on design debt itself, so I borrowed from technical debt, where the problem is better studied.</p>
+        <p class="max-w-xl rounded-2xl border-l-4 border-ddl-band bg-white p-5"><strong>The design problem:</strong> a design lead needs to walk into quarterly planning with a short, ranked case for design fixes, in the terms a product manager already uses, and the PM needs to be able to say yes to part of it within the team’s capacity.</p>
+      </div>
+      <ul class="divide-y divide-ddl-line border-y border-ddl-line [&_b]:block [&_b]:text-[clamp(1.75rem,3vw,2.5rem)] [&_b]:leading-none [&_b]:font-extrabold [&_b]:tracking-[-.03em] [&_b]:text-ddl-coral [&_li]:py-6 [&_p]:mt-2 [&_p]:text-ddl-mute">
+        <li><b>23%</b><p>of developers’ working time lost to technical debt, in a longitudinal study of 43 developers (Besker, Martini and Bosch, 2018). Debt has a running cost, not only a fix cost.</p></li>
+        <li><b>44 studies</b><p>reviewed, with no unified way to prioritise technical debt and almost no guidance on weighing it against new features. Customer and business factors were the most overlooked (Lenarduzzi et al.).</p></li>
+        <li><b>36%</b><p>of the items business stakeholders rated highest were also high technical priority. Linking each item to the business assets it affects helped the two sides agree (Rebouças de Almeida et al., 2020).</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="py-sec">
+    <div class="wrap">
+      <h2 class="max-w-[20ch] text-h2 font-extrabold text-balance">Who it is for</h2>
+      <div class="mt-10 grid gap-4 md:grid-cols-3 *:rounded-2xl *:border *:border-ddl-line *:p-6 [&_h3]:mt-4 [&_h3]:text-[1.25rem] [&_h3]:font-bold [&_p]:mt-2 [&_p]:text-ddl-mute">
+        <div>
+          <span class="grid size-10 place-items-center rounded-full bg-ddl-accs text-note font-bold text-ddl-acc" aria-hidden="true">IH</span>
+          <h3>The design lead</h3>
+          <p>Logs and curates debt with the team, and has to win roadmap time for it. In the sample data, Ingrid Holm.</p>
+        </div>
+        <div>
+          <span class="grid size-10 place-items-center rounded-full bg-ddl-greenbg text-note font-bold text-ddl-green" aria-hidden="true">AS</span>
+          <h3>The product manager</h3>
+          <p>Decides what goes into next quarter. Mostly reads the Planning summary, often through a shared read-only link. In the sample data, Ana Sato.</p>
+        </div>
+        <div>
+          <span class="grid size-10 place-items-center rounded-xl bg-ddl-acc" aria-hidden="true"><svg class="size-5" viewBox="0 0 32 32"><path d="M7 10h18M7 16h12M7 22h7" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span>
+          <h3>The product</h3>
+          <p>Brightline makes invoicing software for small businesses. Invoices, payments and settings are dense forms where inconsistency turns straight into support tickets and unpaid invoices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-sec">
+    <div class="wrap">
+      <h2 class="max-w-[20ch] text-h2 font-extrabold text-balance">Five insights, tagged by how well they hold up</h2>
+      <p class="mt-5 max-w-2xl text-ddl-mute"><span class="rounded-full bg-ddl-greenbg px-3 py-0.5 text-note font-bold whitespace-nowrap text-ddl-green">Evidence-backed</span>, <span class="rounded-full bg-ddl-accs px-3 py-0.5 text-note font-bold whitespace-nowrap text-ddl-acc">Adjacent evidence</span> from technical debt or general practice, or <span class="rounded-full bg-ddl-amberbg px-3 py-0.5 text-note font-bold whitespace-nowrap text-ddl-amber">Hypothesis</span> for my own inference.</p>
+      <ul class="mt-8 border-b border-ddl-line [&>li]:grid [&>li]:gap-x-10 [&>li]:gap-y-2 [&>li]:border-t [&>li]:border-ddl-line [&>li]:py-6 lg:[&>li]:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] [&_h3]:text-[1.25rem] [&_h3]:leading-snug [&_h3]:font-bold [&_p]:text-ddl-mute [&_span]:mt-3 [&_span]:inline-block [&_span]:rounded-full [&_span]:px-3 [&_span]:py-0.5 [&_span]:text-note [&_span]:font-bold">
+        <li><div><h3>Debt is judged on cost, and design describes it in craft terms.</h3><span class="bg-ddl-accs text-ddl-acc">Adjacent evidence</span></div><p>Business and technical stakeholders rank debt differently, and linking items to what the business cares about aligned them (Rebouças de Almeida et al.). So every item states its cost in tickets, drop-off, hours or revenue, and what fixing it unlocks on the roadmap.</p></li>
+        <li><div><h3>A vague feeling can’t be judged. A case with evidence can.</h3><span class="bg-ddl-greenbg text-ddl-green">Evidence-backed</span></div><p>NN/g’s UX debt process asks for location, frequency, reporter and effort for every issue (Kaley, 2018). The debt item is built on those fields, with linked evidence as the proof.</p></li>
+        <li><div><h3>Arguing case by case is the real failure.</h3><span class="bg-ddl-accs text-ddl-acc">Adjacent evidence</span></div><p>A value-against-effort matrix gives a group a consistent method and reduces the pull of the loudest opinion (Gibbons, 2018). RICE was built so teams can defend their decisions to others (McBride, 2018). One visible rule sets the order before the meeting.</p></li>
+        <li><div><h3>The decision happens against a fixed capacity.</h3><span class="bg-ddl-amberbg text-ddl-amber">Hypothesis</span></div><p>The research has almost no guidance on debt against new features (Lenarduzzi et al.). My inference is that the PM’s real question is “what fits”, so the summary shows picked items against the team’s sprint-weeks, live.</p></li>
+        <li><div><h3>Funding continues only if wins are visible.</h3><span class="bg-ddl-greenbg text-ddl-green">Evidence-backed</span></div><p>NN/g recommends showing progress over time with easy-to-understand visuals, so leadership sees the impact (Kaley, 2018). That is the job of the Paid down view.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- The debt item: four parts, then the life of an item -->
+  <section class="bg-ddl-band py-sec text-white [--focus:#fff]">
+    <div class="wrap">
+      <div class="grid items-end gap-6 lg:grid-cols-2">
+        <h2 class="max-w-[18ch] text-h2 font-extrabold text-balance">A debt item has four parts, and one of them is proof</h2>
+        <p class="max-w-xl text-ddl-foam">Before designing screens I defined the smallest unit a product team could judge. Each part answers a question a PM would ask in the meeting. Impact is set by the team after looking at the evidence; effort is a T-shirt size engineering can agree to in a minute: S about 1 sprint-week, M about 3, L about 6.</p>
+      </div>
+      <p class="mt-12 text-note font-semibold text-ddl-mint">DD-031 · Error messages that don’t say how to fix the problem</p>
+      <dl class="mt-4 grid gap-px overflow-hidden rounded-2xl bg-white/15 md:grid-cols-2 xl:grid-cols-4 *:bg-ddl-band *:p-6 [&_dd]:mt-3 [&_dd]:text-ddl-foam [&_dt]:text-[1.25rem] [&_dt]:font-bold [&_small]:block [&_small]:text-note [&_small]:font-medium [&_small]:text-ddl-mint">
+        <div><dt>What’s wrong<small>What does the user experience?</small></dt><dd>A failed payment shows “Payment failed (402)” with no next step. Customers retry the same card or give up.</dd></div>
+        <div><dt>Where<small>How many people meet it?</small></dt><dd>4 places, about 2,770 people a month, led by Customer portal › Pay invoice.</dd></div>
+        <div><dt>Evidence<small>How do we know?</small></dt><dd>14 linked items: 6 support tickets, 5 analytics, 3 user quotes. 212 tickets a quarter; 9% leave after a failed card payment.</dd></div>
+        <div><dt>Effort<small>What will it take?</small></dt><dd>M, about 3 sprint-weeks. Fixing it unlocks an estimated €28k a quarter in recovered invoices.</dd></div>
+      </dl>
+      <h3 class="mt-16 text-[1.25rem] font-bold">How an item moves through the ledger</h3>
+      <ol class="mt-6 grid gap-6 md:grid-cols-5 [counter-reset:s] [&>li]:border-t-4 [&>li]:border-ddl-mint [&>li]:pt-4 [&>li]:[counter-increment:s] [&>li]:before:block [&>li]:before:text-note [&>li]:before:font-bold [&>li]:before:text-ddl-mint [&>li]:before:content-[counter(s)] [&_b]:mt-1 [&_b]:block [&_b]:text-[1.125rem] [&_span]:mt-1 [&_span]:block [&_span]:text-note [&_span]:text-ddl-foam">
+        <li><b>Log</b><span>A designer logs a problem with screenshots and where it appears.</span></li>
+        <li><b>Prove</b><span>Tickets, analytics and quotes are linked as evidence.</span></li>
+        <li><b>Rank</b><span>Impact and effort are set, and the rule places it in the list.</span></li>
+        <li><b>Plan</b><span>The PM picks items for the quarter on the Planning summary.</span></li>
+        <li><b>Pay down</b><span>Shipped fixes show before and after, with results.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="py-sec">
+    <div class="wrap">
+      <h2 class="max-w-[20ch] text-h2 font-extrabold text-balance">Four screens, each answering one question</h2>
+      <div class="mt-10 overflow-x-auto" tabindex="0" role="region" aria-label="The four screens">
+        <table class="w-full min-w-[44rem] text-note [&_:is(th,td)]:border-b [&_:is(th,td)]:border-ddl-line [&_:is(th,td)]:px-4 [&_:is(th,td)]:py-[.9rem] [&_:is(th,td)]:text-left [&_:is(th,td)]:align-top [&_td]:text-ddl-mute [&_tbody_th]:font-bold [&_thead_th]:font-semibold [&_thead_th]:text-ddl-mute">
+          <thead><tr><th>Screen</th><th>Question it answers</th><th>Key element</th><th>Mainly for</th></tr></thead>
+          <tbody>
+            <tr><th>Planning summary</th><td>What should we fund next quarter, and what does it cost us today?</td><td>Top 5 ranked cards and a live “Picked for Q1” panel with capacity</td><td>PM, in the meeting</td></tr>
+            <tr><th>Debt item</th><td>Is this a real problem, and how big?</td><td>Screenshots, where it appears, linked evidence, discussion</td><td>Design lead, designers</td></tr>
+            <tr><th>Prioritised list</th><td>What do we fix first, and why in that order?</td><td>Ranked table with an impact-against-effort chart</td><td>The whole team</td></tr>
+            <tr><th>Paid down</th><td>Did the work make a difference?</td><td>Fixed items by quarter, with before and after screens and results</td><td>Design lead, leadership</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Decisions: text beside its evidence. Each closes on how strong that evidence is. -->
+  <section class="bg-ddl-bg py-sec" id="decisions">
+    <div class="wrap space-y-[clamp(5rem,10vw,8rem)] [&_.why]:mt-6 [&_.why]:rounded-xl [&_.why]:bg-white [&_.why]:p-4 [&_.why]:text-note [&_.why]:text-ddl-mute [&_.tag]:mr-1 [&_.tag]:inline-block [&_.tag]:rounded-full [&_.tag]:px-3 [&_.tag]:py-0.5 [&_.tag]:font-bold [&_figcaption]:mt-3 [&_figcaption]:text-note [&_figcaption]:text-ddl-mute [&_img]:rounded-2xl [&_img]:shadow-[0_20px_50px_rgba(11,79,76,.14)] [&_p]:mt-4 [&_p]:max-w-xl [&_p]:text-ddl-mute [&_p_strong]:text-ddl-ink">
+
+      <div class="grid items-start gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+        <div>
+          <p class="!mt-0 font-bold !text-ddl-acc">Decision 1</p>
+          <h2 class="mt-2 max-w-[18ch] text-h3 font-extrabold text-balance">Lead with the Planning summary, in the PM’s units</h2>
+          <p><strong>The choice.</strong> The app opens on a one-page summary for the next planning meeting, not on the backlog. Four figures give the cost of the top five items today: 513 support tickets a quarter, about 140 hours a month of user time lost, €28k a quarter at risk, and about 14 sprint-weeks to fix all of them.</p>
+          <p>Each card repeats that logic for one item: a cost-today box with three measures, a line on what fixing it unlocks on the roadmap, and an effort size.</p>
+          <p><strong>The picking panel.</strong> Ticking “Plan for Q1” adds a card to a panel that shows capacity (5 of 8 sprint-weeks for three picks), the totals if they ship, and a warning when a pick would overrun: adding the settings fix would take the team to 11 of 8. The PM’s question is what fits, so the screen answers it. Copy share link and Export PDF cover the PM who reads it away from the app.</p>
+          <div class="why"><span class="tag bg-ddl-accs text-ddl-acc">Adjacent evidence</span> for framing debt in business terms. <span class="tag bg-ddl-amberbg text-ddl-amber">Hypothesis</span> that a one-page summary with a live capacity panel convinces a PM better than a list. That is what the validation plan tests first.</div>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 *:min-w-0">
+          <figure><img src="img/ddl/card.jpg" width="1176" height="910" alt="A ranked card for “Error messages that don’t say how to fix the problem”: 212 support tickets a quarter, 9% leave after a failed card payment, 31 hours a month of support time, what fixing it unlocks, effort M about 3 weeks, and a ticked Plan for Q1 checkbox." loading="lazy"><figcaption>Each card states the cost today, what the fix unlocks and the effort.</figcaption></figure>
+          <figure><img src="img/ddl/picked.jpg" width="1176" height="1066" alt="Picked for Q1 2027: three items with owners and sizes, team capacity at 5 of 8 sprint-weeks, a note that adding the settings item would reach 11 of 8, totals of 313 tickets a quarter, about 113 hours a month and up to €28k a quarter, and an Add 3 items to Q1 plan button." loading="lazy"><figcaption>The panel updates as cards are ticked, and warns before capacity runs out.</figcaption></figure>
+          <figure class="sm:col-span-2"><img src="img/ddl/kpis.jpg" width="2304" height="300" alt="Four figures: support tickets 513 a quarter, up 18 since November; user time lost about 140 hours a month; revenue at risk €28k a quarter; effort for all 5 about 14 sprint-weeks." loading="lazy"><figcaption>The four cost figures that open the summary.</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="grid items-start gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+        <div>
+          <p class="!mt-0 font-bold !text-ddl-acc">Decision 2</p>
+          <h2 class="mt-2 max-w-[18ch] text-h3 font-extrabold text-balance">A debt item is a case someone can judge</h2>
+          <p><strong>The choice.</strong> The Debt item page reads like a short case file: the problem in the user’s words, screenshots with the problem area outlined, where it appears and how many people meet it each month, then linked evidence filterable by tickets, analytics and quotes, each with its source, date and who added it.</p>
+          <p><strong>Three kinds of evidence, on purpose.</strong> Tickets show volume, analytics show scale, and quotes show why it hurts. In DD-031, a bakery owner who had to phone a customer and read out the bank details makes the 9% drop-off mean something.</p>
+          <p><strong>No evidence, no rank.</strong> A new item shows a “Ready to rank” checklist, with impact and effort as “Set impact” and “Set effort” buttons rather than empty fields. Logging stays quick; only ranking waits for proof.</p>
+          <div class="why"><span class="tag bg-ddl-greenbg text-ddl-green">Practice guidance</span> for the fields, which follow NN/g’s UX debt tracking. <span class="tag bg-ddl-amberbg text-ddl-amber">Hypothesis</span> that the evidence gate raises trust without making logging feel like paperwork.</div>
+        </div>
+        <div class="grid gap-6">
+          <figure><img src="img/ddl/item.jpg" width="2400" height="1500" alt="Debt item DD-031: the problem in plain words, two screenshots with the problem area outlined, where it appears, and a details panel with payments, high impact, effort M about 3 sprint-weeks, ranked number 2, owner Priya Nair." loading="lazy"><figcaption>DD-031 as a case file: problem, screenshots, reach and details.</figcaption></figure>
+          <figure><img src="img/ddl/evidence.jpg" width="1576" height="1208" alt="Linked evidence for DD-031: 14 items with filters for tickets, analytics and quotes, each showing its source, date and who added it." loading="lazy"><figcaption>Linked evidence, with every source one click from the original.</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="grid items-start gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+        <div>
+          <p class="!mt-0 font-bold !text-ddl-acc">Decision 3</p>
+          <h2 class="mt-2 max-w-[18ch] text-h3 font-extrabold text-balance">One ranking rule, simple enough to say in the meeting</h2>
+          <p><strong>The choice.</strong> The list is ranked by user impact against effort, and ties go to the item with more support tickets. The rule is printed under the list heading on both the list and the summary, so nobody has to ask how the order was made.</p>
+          <div class="mt-6 rounded-2xl bg-ddl-band p-6 text-white">
+            <p class="!mt-0 text-[clamp(1.375rem,2.4vw,1.75rem)] font-extrabold tracking-[-.02em] !text-white">Score = impact × 2 − effort</p>
+            <p class="!mt-2 text-note !text-ddl-mint">Impact: High 3, Medium 2, Low 1. Effort: S 1, M 2, L 3. Equal scores go to more support tickets.</p>
+          </div>
+          <p>Impact counts double so that a small fix to something trivial can’t outrank a medium fix to something that hurts.</p>
+          <p><strong>Why not RICE.</strong> Two of its four factors are already in the item: reach is the “where it appears” count and the ticket tiebreak, and confidence is handled by not ranking items without evidence. Two visible criteria also follow NN/g’s advice that matrices get hard to read past two.</p>
+          <p><strong>Chart and table together.</strong> An optional 3×3 chart with numbered markers matching the rank sits beside the table. The chart shows clusters; the table gives the exact order and works with a screen reader.</p>
+          <div class="why"><span class="tag bg-ddl-greenbg text-ddl-green">Moderate</span> for ranking on value against effort. <span class="tag bg-ddl-coralbg text-ddl-coral">Weak</span> for the specific weights, which are my judgement. A sensitivity check is in the plan below.</div>
+        </div>
+        <div class="grid gap-6">
+          <!-- The rule applied to the nine items on the chart; the bar is the score out of 5 -->
+          <div class="rounded-2xl bg-white p-6 shadow-[0_20px_50px_rgba(11,79,76,.08)]">
+            <h3 class="text-[1.125rem] font-bold">How the nine items on the chart score</h3>
+            <p class="!mt-1 text-note">Brightline sample data. Bars show the score out of 5.</p>
+            <ol class="mt-5 grid gap-3 text-note [&>li]:grid [&>li]:grid-cols-[2rem_minmax(0,1fr)_2rem] [&>li]:items-center [&>li]:gap-3 sm:[&>li]:grid-cols-[2rem_minmax(0,1fr)_7rem_2rem] [&_.n]:rounded-lg [&_.n]:bg-ddl-accs [&_.n]:py-0.5 [&_.n]:text-center [&_.n]:font-extrabold [&_.n]:text-ddl-acc [&_.bar]:hidden [&_.bar]:h-3 [&_.bar]:overflow-hidden [&_.bar]:rounded-full [&_.bar]:bg-ddl-accs sm:[&_.bar]:block [&_.bar_i]:block [&_.bar_i]:h-full [&_.bar_i]:rounded-full [&_.bar_i]:bg-ddl-acc [&_.s]:text-right [&_.s]:text-[1rem] [&_.s]:font-extrabold [&_.s]:tabular-nums [&_small]:block [&_small]:text-ddl-mute">
+              <li><span class="n">1</span><span>Bulk actions hidden behind a right-click<small>Invoices · High · S · 64 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-full"></i></span><span class="s">5</span></li>
+              <li><span class="n">2</span><span>Error messages that don’t say how to fix the problem<small>Payments · High · M · 212 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-4/5"></i></span><span class="s">4</span></li>
+              <li><span class="n">3</span><span>Settings split across three pages<small>Settings · High · L · 148 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-3/5"></i></span><span class="s">3</span></li>
+              <li><span class="n">4</span><span>Two different date pickers<small>Invoices + Payments · Medium · S · 37 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-3/5"></i></span><span class="s">3</span></li>
+              <li><span class="n">5</span><span>Recurring invoice schedules can’t be edited once started<small>Recurring invoices · Medium · M · 52 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-2/5"></i></span><span class="s">2</span></li>
+              <li><span class="n">6</span><span>PDF preview doesn’t match the invoice that gets sent<small>Invoices · Medium · M · 29 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-2/5"></i></span><span class="s">2</span></li>
+              <li><span class="n">7</span><span>VAT field labels differ between invoices and quotes<small>Quotes · Medium · L · 41 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-1/5"></i></span><span class="s">1</span></li>
+              <li><span class="n">8</span><span>Button labels mix “Save”, “Done” and “Apply”<small>Across the app · Low · S · 12 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-1/5"></i></span><span class="s">1</span></li>
+              <li><span class="n">9</span><span>Empty dashboard tells new accounts nothing<small>Dashboard · Low · M · 8 tickets/qtr</small></span><span class="bar" aria-hidden="true"><i class="w-0"></i></span><span class="s">0</span></li>
+            </ol>
+          </div>
+          <figure><img src="img/ddl/matrix.jpg" width="1576" height="780" alt="User impact against effort: a 3 by 3 grid with High, Medium and Low impact rows and Effort S, M and L columns, holding numbered markers 1 to 9. Markers 1, 2 and 4 are filled because they are picked for Q1 2027." loading="lazy"><figcaption>The chart on the Prioritised list. Filled markers are picked for Q1.</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="grid items-start gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+        <div>
+          <p class="!mt-0 font-bold !text-ddl-acc">Decision 4</p>
+          <h2 class="mt-2 max-w-[18ch] text-h3 font-extrabold text-balance">Paid down closes the loop</h2>
+          <p><strong>The choice.</strong> Fixed items are grouped by quarter. Each shows before and after screens, a sentence on what changed, and two results with their measurement window. After the due date moved next to the invoice date, late invoices fell 11% in the six weeks after release, and tickets asking where to set it fell by 31 a quarter.</p>
+          <p>Four figures sum the year: 6 items fixed, 188 fewer tickets a quarter, about 95 hours a month given back to users, for about 11 sprint-weeks of effort. Each fix credits the people who shipped it.</p>
+          <p><strong>Why.</strong> The next planning meeting goes better if the last one’s bets can be shown to have paid off.</p>
+          <div class="why"><span class="tag bg-ddl-greenbg text-ddl-green">Moderate</span> for showing progress. <span class="tag bg-ddl-coralbg text-ddl-coral">Weak</span> for attribution: a before-and-after comparison isn’t proof that the fix caused the change, so each result names its window and what it was compared with.</div>
+        </div>
+        <div class="grid gap-6">
+          <figure><img src="img/ddl/paid.jpg" width="2304" height="878" alt="A fix from Q4 2026: due date field hidden below the fold on the invoice form, with before and after screens, a note on what changed, and results of minus 11% late invoices and minus 31 support tickets a quarter." loading="lazy"><figcaption>A fix on the Paid down timeline, with its results and window.</figcaption></figure>
+          <figure><img src="img/ddl/list.jpg" width="2400" height="1500" alt="The Prioritised list: tabs for all open, planned Q1, mine and needs evidence, filters, the impact-against-effort chart and the ranked table." loading="lazy"><figcaption>The Prioritised list, where the rule is printed under the heading.</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="grid items-start gap-[clamp(2rem,5vw,4rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+        <div>
+          <p class="!mt-0 font-bold !text-ddl-acc">Decision 5</p>
+          <h2 class="mt-2 max-w-[18ch] text-h3 font-extrabold text-balance">A calm, lived-in interface that meets WCAG 2.2 AA</h2>
+          <p><strong>Visual direction.</strong> I explored 20 visual directions for the Planning summary before choosing teal, Manrope and soft rounded cards. It reads as calm and trustworthy next to the coral used for cost. Owners, avatars, comment counts and recent activity make it feel lived in: a ledger with no people in it suggests nobody is behind the numbers.</p>
+          <p><strong>Accessibility.</strong> Every text pair is checked at 4.5:1 or more and control borders at 3:1. Status never relies on colour alone. All controls are real buttons, links and inputs with visible focus, and changes to the picked totals are announced politely.</p>
+          <p><strong>The link to design systems.</strong> Several sample items are design system drift: two date pickers, button labels that mix “Save”, “Done” and “Apply”, and invoice status shown by colour alone. The ledger is where that kind of drift gets funded, not just found.</p>
+          <div class="why"><span class="tag bg-ddl-greenbg text-ddl-green">Standards</span> for accessibility, though conformance isn’t proof of usability. <span class="tag bg-ddl-amberbg text-ddl-amber">Hypothesis</span> that the lived-in detail raises trust rather than adding noise.</div>
+        </div>
+        <div class="grid gap-4 self-stretch content-center">
+          <ul class="grid grid-cols-2 gap-3 text-note sm:grid-cols-4 [&>li]:rounded-2xl [&>li]:bg-white [&>li]:p-4 [&_b]:block [&_i]:mb-3 [&_i]:block [&_i]:h-14 [&_i]:rounded-xl [&_span]:text-ddl-mute">
+            <li><i class="bg-ddl-band"></i><b>Teal band</b><span>#0B4F4C</span></li>
+            <li><i class="bg-ddl-acc"></i><b>Teal</b><span>Actions, picks</span></li>
+            <li><i class="bg-ddl-coralbg ring-2 ring-ddl-coral ring-inset"></i><b>Coral</b><span>Cost, impact</span></li>
+            <li><i class="border border-ddl-line bg-ddl-bg"></i><b>Mist</b><span>Ground</span></li>
+          </ul>
+          <p class="!mt-2 !max-w-none text-[clamp(2.5rem,6vw,4.5rem)] leading-none font-extrabold tracking-[-.04em] !text-ddl-ink" aria-hidden="true">Manrope Aa</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-sec">
+    <div class="wrap">
+      <h2 class="max-w-[20ch] text-h2 font-extrabold text-balance">Every screen is designed for the day it’s empty, slow or broken</h2>
+      <p class="mt-5 max-w-2xl text-lede text-ddl-mute">A design lead first opens the ledger with nothing in it, and a PM may open a shared link while evidence is still loading. Each state explains itself and offers one next step.</p>
+      <div class="mt-10 grid gap-x-5 gap-y-8 sm:grid-cols-2 xl:grid-cols-4 [&_figcaption]:mt-3 [&_figcaption]:text-note [&_figcaption]:text-ddl-mute [&_figcaption_b]:text-ddl-ink [&_img]:aspect-[4/3] [&_img]:w-full [&_img]:rounded-xl [&_img]:border [&_img]:border-ddl-line [&_img]:object-cover [&_img]:object-left-top">
+        <figure><img src="img/ddl/few.jpg" width="2400" height="1500" alt="Planning summary with fewer than three ranked items." loading="lazy"><figcaption><b>Fewer than 3 ranked.</b> The summary warns that a case is stronger with at least three options and lists what’s waiting to be ranked.</figcaption></figure>
+        <figure><img src="img/ddl/planempty.jpg" width="2400" height="1500" alt="Planning summary with nothing ranked yet." loading="lazy"><figcaption><b>Nothing ranked yet.</b> Cost figures show a dash, and the page points to the logged items closest to ready.</figcaption></figure>
+        <figure><img src="img/ddl/itemerror.jpg" width="1576" height="1182" alt="Linked evidence with an error banner: evidence didn’t load, your 14 linked items are safe, with Try again and Copy error details." loading="lazy"><figcaption><b>Evidence failed to load.</b> Only that section fails. The banner says the data is safe and offers Try again.</figcaption></figure>
+        <figure><img src="img/ddl/loading.jpg" width="2400" height="1500" alt="The Prioritised list loading, with skeleton rows." loading="lazy"><figcaption><b>List loading.</b> Skeleton rows appear only if loading takes longer than about 300 ms.</figcaption></figure>
+        <figure><img src="img/ddl/noresults.jpg" width="2400" height="1500" alt="The Prioritised list with no items matching the filters." loading="lazy"><figcaption><b>No filter results.</b> The empty state names the active filters and offers Clear filters.</figcaption></figure>
+        <figure><img src="img/ddl/listempty.jpg" width="2400" height="1500" alt="The Prioritised list on first use, with nothing logged." loading="lazy"><figcaption><b>First use.</b> Log your first item or import a spreadsheet, with three places to look for debt.</figcaption></figure>
+        <figure><img src="img/ddl/paidempty.jpg" width="2400" height="1500" alt="Paid down with nothing fixed yet." loading="lazy"><figcaption><b>Nothing fixed yet.</b> Shows what’s coming up in Q1 instead of an empty timeline.</figcaption></figure>
+        <figure><img src="img/ddl/noevidence.jpg" width="2400" height="1500" alt="A new debt item, DD-054, with no evidence, a Ready to rank checklist and Set impact and Set effort buttons." loading="lazy"><figcaption><b>New item, no evidence.</b> A Ready to rank checklist, and Set impact and Set effort buttons.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-ddl-bg py-sec" id="validation">
+    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
+      <div>
+        <h2 class="max-w-[16ch] text-h2 font-extrabold text-balance">What isn’t proven yet, and how I’ll test it</h2>
+        <p class="mt-6 max-w-xl border-l-4 border-ddl-amber pl-4 text-ddl-ink">No testing has been done yet. The Planning summary hasn’t been shown to product people, so nothing on this page is a finding about how they react.</p>
+        <p class="mt-6 max-w-xl text-ddl-mute">These are design rationale or hypotheses, not findings:</p>
+        <ul class="mt-3 max-w-xl list-disc space-y-2 pl-5 text-ddl-mute marker:text-ddl-amber">
+          <li>That a one-page summary in business units convinces a PM better than a ranked list.</li>
+          <li>That the live capacity panel speeds up the decision.</li>
+          <li>That the ranking weights produce an order a product team accepts.</li>
+          <li>That requiring evidence before ranking doesn’t make logging feel like paperwork.</li>
+          <li>That before-and-after results keep funding going.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-[1.25rem] font-bold">Planned test of the summary</h3>
+        <ol class="mt-5 grid gap-3 [counter-reset:p] [&>li]:relative [&>li]:rounded-2xl [&>li]:bg-white [&>li]:py-4 [&>li]:pr-5 [&>li]:pl-16 [&>li]:text-ddl-mute [&>li]:[counter-increment:p] [&>li]:before:absolute [&>li]:before:top-4 [&>li]:before:left-4 [&>li]:before:grid [&>li]:before:size-8 [&>li]:before:place-items-center [&>li]:before:rounded-lg [&>li]:before:bg-ddl-acc [&>li]:before:text-note [&>li]:before:font-extrabold [&>li]:before:text-white [&>li]:before:content-[counter(p)] [&_strong]:text-ddl-ink">
+          <li><strong>Who.</strong> Two or three product managers or leads in B2B software who plan a quarter. 30 minutes each, remote, with the live prototype.</li>
+          <li><strong>Task.</strong> “You have 8 sprint-weeks next quarter. Here is the design team’s summary. What would you fund, and what would you need to know first?”</li>
+          <li><strong>What I’ll note.</strong> Which items they pick, which numbers they quote back, what they question or don’t believe, and whether “Fixing it unlocks” or the cost figures carried the decision.</li>
+          <li><strong>A plain list to compare.</strong> Show the same items as a ranked list and ask which they would rather receive before a planning meeting, and why.</li>
+          <li><strong>Weights check.</strong> Re-rank the items with impact counted once and three times, and see whether the top five changes enough to matter.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-sec">
+    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
+      <div class="space-y-5">
+        <h2 class="max-w-[16ch] text-h2 font-extrabold text-balance">Starting from the meeting changed the product</h2>
+        <p class="max-w-xl text-lede text-ddl-mute">Designing the Planning summary first made the rest easier to decide. The capacity panel set the effort sizes, the cost box set which evidence an item needs, and the PM’s need for proof that past fixes worked led to Paid down. Starting from the backlog, I would have built a better issue tracker and stopped there.</p>
+        <p class="max-w-xl text-ddl-mute">The weakest part is the one that matters most to a sceptical PM: the numbers. Revenue at risk and hours lost are estimates built from tickets and analytics, and the design has to show how each was worked out before anyone quotes it in a meeting.</p>
+      </div>
+      <div>
+        <h3 class="text-[1.25rem] font-bold">Next steps</h3>
+        <ul class="mt-4 *:flex *:gap-3 *:border-b *:border-ddl-line *:py-[.8rem] *:text-ddl-mute *:before:mt-[.45rem] *:before:size-2.5 *:before:flex-none *:before:rounded-full *:before:bg-ddl-acc *:before:content-['']">
+          <li>Run the summary test with two or three product people and add what convinced them here.</li>
+          <li>Show how each cost figure is calculated, on hover and in the PDF export.</li>
+          <li>Design intake from where debt already lives: a Jira label, a support tag, a spreadsheet import.</li>
+          <li>Build the key screens as a Figma prototype alongside the coded one.</li>
+        </ul>
+        <a class="mt-8 inline-flex min-h-12 items-center gap-3 rounded-xl bg-ddl-acc px-6 font-bold text-white transition-colors duration-150 hover:bg-ddl-band" href="https://designdebtledger.madsbuciek.com/" target="_blank" rel="noopener">Try the live prototype <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-ddl-line py-band">
+    <div class="wrap">
+      <h2 class="text-[1.25rem] font-bold">Sources</h2>
+      <ol class="mt-5 list-decimal columns-1 gap-10 pl-5 text-note text-ddl-mute md:columns-2 *:mb-2 *:break-inside-avoid [&_a]:text-ddl-acc [&_a]:underline [&_a]:underline-offset-[.2em]">
+        <li>Kaley, A. (2018). <a href="https://www.nngroup.com/articles/ux-debt/">UX Debt: How to Identify, Prioritize, and Resolve</a>. Nielsen Norman Group.</li>
+        <li>Gibbons, S. (2018). <a href="https://www.nngroup.com/articles/prioritization-matrices/">Using Prioritization Matrices to Inform UX Decisions</a>. Nielsen Norman Group.</li>
+        <li>McBride, S. (2018). <a href="https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/">RICE: Simple prioritization for product managers</a>. Intercom.</li>
+        <li>Besker, T., Martini, A. and Bosch, J. (2018). Technical debt cripples software developer productivity. TechDebt 2018, ACM. <a href="https://getdx.com/research/technical-debt-cripples-developer-productivity/">Summary</a>.</li>
+        <li>Lenarduzzi, V., Besker, T., Taibi, D., Martini, A. and Arcelli Fontana, F. <a href="https://arxiv.org/abs/1904.12538">Technical Debt Prioritization: State of the Art. A Systematic Literature Review</a>.</li>
+        <li>Rebouças de Almeida, R., do Nascimento Ribeiro, R., Treude, C. and Kulesza, U. (2020). <a href="https://arxiv.org/abs/2010.09711">Business-Driven Technical Debt Prioritization: An Industrial Case Study</a>.</li>
+        <li>W3C. <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a>.</li>
+      </ol>
+      <p class="mt-5 max-w-2xl text-note text-ddl-mute">Technical debt studies are used as adjacent evidence. They concern code, not design, and I found no comparable research on prioritising design debt.</p>
+    </div>
+  </section>
+
+  <a class="group block bg-look-bg px-gut py-[clamp(3rem,8vw,6rem)] font-inter text-look-ink" href="second-look.html">
+    <span class="mb-3 block font-semibold opacity-80">Next case</span>
+    <strong class="block text-next font-bold tracking-[-.06em] transition-transform duration-300 ease-[ease] group-hover:translate-x-[.15em]">second look</strong>
+  </a>
+</main>
+
+<!-- Footer: the hero turned upside down. Cobalt ground, the volt question and button on top, and the name
+     full-bleed along the bottom, stretched tall and cropped at the bottom edge (--foot-name-h, set below). -->
+<footer class="relative overflow-clip bg-hero-bg text-hero-name">
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-6 px-gut pt-[clamp(3rem,7vw,6rem)] pb-[max(2.2vw,1.25rem)]">
+    <p class="max-w-[20em] font-inter text-[clamp(1.375rem,2.6vw,3rem)] leading-[1.12] tracking-[-.035em] text-volt">Working on a product that has outgrown its first design?</p>
+    <a class="inline-block rounded-full bg-volt px-[1.4em] py-[.7em] font-display text-[clamp(1.25rem,2.2vw,2rem)] font-extrabold text-hero-bg transition-transform duration-200 hover:scale-104 hover:-rotate-3" href="mailto:hello@madsbuciek.com">Say hello!</a>
+  </div>
+  <div class="relative h-(--foot-name-h,24.5vw)" data-foot-name>
+    <p class="absolute inset-x-0 bottom-0 flex origin-bottom justify-between font-display leading-none whitespace-nowrap uppercase select-none" data-text-pressure>Mads Buciek</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/text-pressure.js"></script>
+</body>
+</html>
