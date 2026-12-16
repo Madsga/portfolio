@@ -153,6 +153,20 @@
   --color-ddl-green: #1B6633;
   --color-ddl-greenbg: #E4F3E8;
 
+  /* Fairec Design System: the system's own tokens (purple ramp, navy, neutrals) */
+  --color-fairec-bg: #F7F7FE;
+  --color-fairec-wash: #F0F0FC;
+  --color-fairec-line: #DDDEF6;
+  --color-fairec-edge: #BDBFEE;
+  --color-fairec-ink: #0B0C2B;
+  --color-fairec-muted: #4C4954;
+  --color-fairec-purple: #5A4FD5;
+  --color-fairec-deep: #4A3FC4;
+  --color-fairec-indigo: #2E33B5;
+  --color-fairec-lilac: #9B9EE5;
+  --color-fairec-dusk: #171A5E;
+  --color-fairec-red: #C60202;
+  --color-fairec-green: #007F35;
   /* Toast */
   --color-toast: #111827;
 
@@ -162,6 +176,8 @@
   --font-mono: "JetBrains Mono", monospace;
   --font-plex: "IBM Plex Sans", system-ui, sans-serif;
   --font-plexmono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-geist: "Geist", "Inter", system-ui, sans-serif;
+  --font-geistmono: "Geist Mono", ui-monospace, monospace;
 
   /* Mobile first; these replace the old max-width breakpoints */
   --breakpoint-*: initial;

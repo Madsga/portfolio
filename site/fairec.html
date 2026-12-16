@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Fairec Design System – Mads Buciek</title>
+<meta name="description" content="Fairec Design System: one set of tokens, components and patterns for a recruiting platform's marketing site and product, built from an audit of both and checked for WCAG 2.2 AA on every build.">
+<link rel="canonical" href="https://madsbuciek.com/fairec.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mads Buciek">
+<meta property="og:title" content="Fairec Design System – Mads Buciek">
+<meta property="og:description" content="One set of tokens, components and patterns for a recruiting platform's marketing site and product, built from an audit of both and checked for WCAG 2.2 AA on every build.">
+<meta property="og:url" content="https://madsbuciek.com/fairec.html">
+<meta property="og:image" content="https://madsbuciek.com/img/share/fairec.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="bg-fairec-bg font-inter text-fairec-ink [--focus:var(--color-fairec-purple)]">
+
+<header class="absolute inset-x-0 top-0 z-5 flex items-center justify-between gap-4 px-gut py-5 text-[1rem] font-semibold">
+  <a class="underline-offset-[.25em] hover:underline" href="index.html">Mads Buciek</a>
+  <a class="underline-offset-[.25em] hover:underline" href="work.html">All work</a>
+</header>
+
+<main>
+  <!-- Hero: the system's purple ramp, built live from its tokens -->
+  <section class="flex min-h-svh flex-col overflow-clip pt-28 bg-[radial-gradient(70rem_32rem_at_50%_100%,rgba(90,79,213,.22),transparent_70%)]">
+    <div class="wrap">
+      <p class="text-[1.25rem] font-semibold">Fairec Design System<small class="block text-note font-normal text-fairec-muted">Tokens, components and patterns for a hiring platform</small></p>
+      <h1 class="mt-8 mb-6 max-w-[15ch] font-geist text-[clamp(2.5rem,6.6vw,6rem)] leading-none font-medium tracking-[-.045em]">One system for the site and the product.</h1>
+      <p class="max-w-[36rem] text-lede text-fairec-muted">Fairec hides who a candidate is until a recruiter has judged the work. Its marketing site and its recruiter platform had grown apart in colour, type and tone. I audited both and built one design system for them: tokens, React components, patterns and a documentation site developers can work from.</p>
+      <div class="mt-8 flex flex-wrap gap-[.6rem] *:rounded-lg *:border *:border-fairec-line *:bg-white *:px-[.8rem] *:py-[.45rem] *:text-note" aria-label="What the system contains"><span>241 tokens</span><span>30 components</span><span>10 patterns</span><span>WCAG 2.2 AA, checked on every build</span></div>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="inline-flex items-center gap-[.6rem] rounded-xl bg-[linear-gradient(137deg,#5A4FD5_65%,#2E33B5_94%)] px-5 py-[.8rem] font-medium text-white transition-[filter] duration-150 hover:brightness-110" href="https://fairec.madsbuciek.com" target="_blank" rel="noopener">Open the design system <span aria-hidden="true">↗</span></a>
+        <a class="inline-flex items-center gap-[.6rem] rounded-xl border border-fairec-edge bg-white px-5 py-[.8rem] font-medium transition-colors duration-150 hover:border-fairec-purple" href="https://fairec.madsbuciek.com/case-study" target="_blank" rel="noopener">Full write-up <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="mt-[clamp(2.5rem,6vw,4rem)]">
+        <p class="mb-4 max-w-[34ch] text-[clamp(1.125rem,2vw,1.5rem)] font-medium tracking-[-.015em]">Five near-identical purples became one ramp, anchored on the brand colour.</p>
+        <ol class="grid grid-cols-11 gap-[3px]" id="ramp" aria-label="Purple ramp, steps 25 to 900. Step 500 is the brand colour, #5A4FD5."></ol>
+      </div>
+    </div>
+    <img class="mx-auto mt-[clamp(2.5rem,6vw,4rem)] w-[min(100%_-_2*var(--spacing-gut),76rem)] rounded-t-md border border-b-0 border-fairec-line shadow-[0_40px_90px_rgba(46,51,181,.18)]" src="img/fairec/overview.jpg" alt="The documentation site's home page: the headline “One system for the site and the platform, built around people deciding”, with links to get started and to the case study." width="2400" height="1500">
+  </section>
+
+  <section class="py-sec">
+    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
+      <div class="space-y-5">
+        <h2 class="max-w-[19ch] text-h2 font-geist font-medium text-balance">Two products that felt like two companies</h2>
+        <p class="max-w-xl text-lede text-fairec-muted">The site is built in Framer with Geist and a purple gradient. The product runs on Material UI defaults, Roboto and a purple-tinted grey. Nothing tied them together, so every new screen added another colour, size or radius.</p>
+      </div>
+      <dl class="grid grid-cols-[7.5rem_1fr] gap-x-6 gap-y-[.9rem] border-t-2 border-fairec-line pt-5 [&>dd]:text-fairec-muted [&>dt]:font-semibold">
+        <dt>Role</dt><dd>Design system designer and front-end developer: audit, tokens, components, documentation</dd>
+        <dt>Scope</dt><dd>Independent project from the public interfaces of fairec.io and platform.fairec.io. Not commissioned by Fairec.</dd>
+        <dt>Built with</dt><dd>W3C design tokens, React, plain CSS, Astro</dd>
+        <dt>Live</dt><dd><a class="text-fairec-purple underline underline-offset-[.2em]" href="https://fairec.madsbuciek.com" target="_blank" rel="noopener">fairec.madsbuciek.com</a></dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="pb-sec">
+    <div class="wrap">
+      <h2 class="max-w-[20ch] text-h2 font-geist font-medium text-balance">The audit counted what ships</h2>
+      <p class="mt-5 max-w-xl text-lede text-fairec-muted">I rendered the marketing site and collected computed styles for every element. The product sits behind a login, so I read its public JavaScript bundle: the colour object with usage counts, type sizes, spacing, radii, routes and interface copy.</p>
+      <div class="mt-12 grid border-t border-fairec-line sm:grid-cols-2 [&_b]:block [&_b]:font-geist [&_b]:text-[clamp(3.5rem,9vw,7.5rem)] [&_b]:leading-none [&_b]:font-medium [&_b]:tracking-[-.05em] [&_span]:text-fairec-muted">
+        <div class="pt-6 sm:pr-6"><b>32</b><span>named colours in the product</span></div>
+        <div class="mt-6 border-t border-fairec-line pt-6 sm:mt-0 sm:border-t-0 sm:border-l sm:pl-6"><b class="text-fairec-red">7</b><span>of them fail WCAG AA where they are used</span></div>
+      </div>
+      <ul class="mt-12 grid gap-8 sm:grid-cols-2 xl:grid-cols-4 *:border-t-2 *:border-fairec-purple *:pt-4 [&_b]:mb-[.6rem] [&_b]:block [&_b]:font-geistmono [&_b]:text-[2.25rem] [&_b]:leading-none [&_b]:font-medium [&_b]:tracking-[-.03em] [&_p]:text-note [&_p]:text-fairec-muted">
+        <li><b>18</b><p>font sizes on the marketing site, several a pixel apart.</p></li>
+        <li><b>25</b><p>padding values, including 5, 7, 15 and 22 px.</p></li>
+        <li><b>15</b><p>corner radii, from 2 px to fully round.</p></li>
+        <li><b>4</b><p>type families: Geist, Inter, Fragment Mono and Roboto, plus Poppins once.</p></li>
+      </ul>
+      <img class="mt-12 w-full rounded-md border border-fairec-line shadow-[0_30px_70px_rgba(46,51,181,.14)]" src="img/fairec/audit.jpg" alt="The UI audit page in the documentation: inventory cards for 32 app colours, 27 site colour tokens, 18 font sizes, 10 fluid sizes, 25 paddings, 15 radii and 4 type families, above a table of app colours and the tokens that replaced them." width="2400" height="1500" loading="lazy">
+      <p class="mt-5 max-w-[40rem] text-note text-fairec-muted">The audit is published with the system, so every decision can be traced back to a number.</p>
+    </div>
+  </section>
+
+  <section class="pb-sec">
+    <div class="wrap">
+      <h2 class="max-w-[22ch] text-h2 font-geist font-medium text-balance">Keep what is Fairec. Name everything else.</h2>
+      <p class="mt-5 max-w-xl text-lede text-fairec-muted">The audit had two outputs: what to remove, and what makes Fairec recognisable and has to survive. The purple, the gradient, deep navy, calm cards and anonymity as a feature were kept. The rest was open to change.</p>
+      <ol class="mt-10 grid gap-px border border-fairec-line bg-fairec-line sm:grid-cols-2 xl:grid-cols-3 *:bg-white *:p-6 [&_b]:mb-2 [&_b]:block [&_b]:text-[1.125rem] [&_b]:font-semibold [&_i]:mb-3 [&_i]:block [&_i]:font-geistmono [&_i]:text-[.875rem] [&_i]:not-italic [&_i]:text-fairec-purple [&_p]:text-note [&_p]:text-fairec-muted">
+        <li><i>01</i><b>Audit the real thing</b><p>Numbers from what ships, not impressions from screenshots.</p></li>
+        <li><i>02</i><b>Tokens first</b><p>Three tiers in the W3C format: primitive, semantic with light and dark, component.</p></li>
+        <li><i>03</i><b>Components from the product’s jobs</b><p>Lists, scoring, revealing identity, confirming, connecting. Not a generic checklist.</p></li>
+        <li><i>04</i><b>Patterns where the risk is</b><p>The flows that can hurt a candidate or a customer got written rules and live examples.</p></li>
+        <li><i>05</i><b>Accessibility in the build</b><p>Contrast is a script that fails the build, not a review comment.</p></li>
+        <li><i>06</i><b>Docs built with the system</b><p>Every example is the code that runs. Every token table is generated.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="border-t border-fairec-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="font-geistmono text-[.875rem] text-fairec-purple">Tokens</span><h3 class="mt-[.6rem] font-geist text-h3 font-medium tracking-[-.03em] text-balance">Three tiers, so a component never knows a hex value</h3></div>
+        <div class="space-y-[.9rem] text-fairec-muted">
+          <p>Components use only semantic and component tokens. That one rule gives the dark theme for free and lets the palette change without touching component code.</p>
+          <p>A small build script with no dependencies turns the source into CSS variables, JSON, typed JavaScript, SCSS, a Tailwind theme and a DTCG file, so the Framer site, the React app and Tailwind projects all read from one place.</p>
+        </div>
+      </div>
+      <div class="grid gap-px border border-fairec-line bg-fairec-line md:grid-cols-3 *:bg-white *:p-6 [&_code]:font-geistmono [&_code]:text-[.875rem] [&_h4]:mb-1 [&_h4]:font-semibold [&_p]:text-note [&_p]:text-fairec-muted">
+        <div><h4>Primitive</h4><p class="mb-5">Raw ramps and scales</p><code class="flex items-center gap-2"><span class="size-4 rounded-[4px] bg-fairec-purple"></span>color.purple.500</code></div>
+        <div><h4>Semantic</h4><p class="mb-5">What a value is for, per theme</p><code class="flex items-center gap-2"><span class="size-4 rounded-[4px] bg-fairec-purple"></span>color.bg.brand</code></div>
+        <div><h4>Component</h4><p class="mb-5">Decisions one component owns</p><code class="flex items-center gap-2"><span class="size-4 rounded-[4px] bg-[linear-gradient(137deg,#5A4FD5_65%,#2E33B5_94%)]"></span>button.primary-bg</code></div>
+      </div>
+      <img class="mt-10 w-full rounded-md border border-fairec-line shadow-[0_30px_70px_rgba(46,51,181,.14)]" src="img/fairec/tokens.jpg" alt="The token reference in dark theme: every token with its CSS variable and resolved light and dark values." width="2400" height="1500" loading="lazy">
+    </div>
+  </section>
+
+  <section class="border-t border-fairec-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="font-geistmono text-[.875rem] text-fairec-purple">Accessibility</span><h3 class="mt-[.6rem] font-geist text-h3 font-medium tracking-[-.03em] text-balance">Contrast is checked by the build, not by review</h3></div>
+        <div class="space-y-[.9rem] text-fairec-muted">
+          <p>The token build checks 96 text, icon and border pairings in light and dark, and stops if one misses AA. It caught a real problem during the work: white text on the dark theme’s hover purple measured 3.98:1, so hover moved one step darker.</p>
+          <p>The failing colours from the audit were fixed with darker steps of the same hue, so the palette still reads as Fairec.</p>
+        </div>
+      </div>
+      <!-- Before and after, in the real colours on white -->
+      <ul class="grid gap-px border border-fairec-line bg-fairec-line sm:grid-cols-2 xl:grid-cols-4 *:bg-white *:p-5 [&_span]:block [&_span]:text-[.8125rem] [&_span]:text-fairec-muted [&_b]:block [&_b]:font-geist [&_b]:text-[1.375rem] [&_b]:font-medium [&_s]:block [&_s]:no-underline [&_s]:font-geistmono [&_s]:text-[.8125rem]">
+        <li><span>Secondary text, before</span><b class="text-[#7185A3]">Applicant 0427</b><s class="text-fairec-red">3.76:1, fails</s></li>
+        <li><span>After: text.muted</span><b class="text-[#6E6A78]">Applicant 0427</b><s class="text-fairec-green">5.26:1, passes</s></li>
+        <li><span>Success text, before</span><b class="text-[#00973F]">Connected</b><s class="text-fairec-red">3.82:1, fails</s></li>
+        <li><span>After: text.success</span><b class="text-[#006A2C]">Connected</b><s class="text-fairec-green">6.78:1, passes</s></li>
+      </ul>
+      <img class="mt-10 w-full rounded-md border border-fairec-line shadow-[0_30px_70px_rgba(46,51,181,.14)]" src="img/fairec/contrast.jpg" alt="The contrast section of the colour foundation: 96 of 96 pairings pass, and a table of the seven failing audit colours with the tokens that replaced them." width="2400" height="1500" loading="lazy">
+    </div>
+  </section>
+
+  <section class="border-t border-fairec-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="font-geistmono text-[.875rem] text-fairec-purple">AI evaluation</span><h3 class="mt-[.6rem] font-geist text-h3 font-medium tracking-[-.03em] text-balance">A score is never red or green</h3></div>
+        <div class="space-y-[.9rem] text-fairec-muted">
+          <p>The product had no shared way to show an AI score. The obvious one, red to green, reads as a verdict and nudges a recruiter to reject before reading why. That works against fair hiring.</p>
+          <p>The score meter uses one neutral colour, always sits next to the AI’s reasoning and evidence, and has a visible state for a score a person has changed.</p>
+        </div>
+      </div>
+      <img class="w-full rounded-md border border-fairec-line shadow-[0_30px_70px_rgba(46,51,181,.14)]" src="img/fairec/ai.jpg" alt="The AI evaluation pattern in dark theme: a Team leadership score of 2 of 5 in purple segments, labelled Limited, with the AI reasoning, an evidence section and a Change score button." width="2400" height="1500" loading="lazy">
+    </div>
+  </section>
+
+  <section class="border-t border-fairec-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="font-geistmono text-[.875rem] text-fairec-purple">Anonymity</span><h3 class="mt-[.6rem] font-geist text-h3 font-medium tracking-[-.03em] text-balance">Revealing a person is a deliberate act</h3></div>
+        <div class="space-y-[.9rem] text-fairec-muted">
+          <p>The product warned about breaking anonymity in four different ways. The pattern replaces them with one confirmation for every action that reveals a candidate: what becomes visible, and that it is logged.</p>
+          <p>Anonymous avatars and names are a built-in state of the components, not a workaround.</p>
+        </div>
+      </div>
+      <img class="w-full rounded-md border border-fairec-line shadow-[0_30px_70px_rgba(46,51,181,.14)]" src="img/fairec/reveal.jpg" alt="The reveal identity pattern: an anonymous Applicant 0427 card with a Reveal applicant button, above do and don't guidance." width="2400" height="1500" loading="lazy">
+    </div>
+  </section>
+
+  <section class="border-t border-fairec-line py-band">
+    <div class="wrap">
+      <div class="mb-10 grid items-end gap-[clamp(1.5rem,5vw,5rem)] lg:grid-cols-2">
+        <div><span class="font-geistmono text-[.875rem] text-fairec-purple">Documentation</span><h3 class="mt-[.6rem] font-geist text-h3 font-medium tracking-[-.03em] text-balance">Written for the developer with the ticket open</h3></div>
+        <div class="space-y-[.9rem] text-fairec-muted">
+          <p>Each component page starts with what the audit found, then when to use it, live examples with their code, do’s and don’ts, accessibility notes, props and the plain HTML.</p>
+          <p>The CSS works without React, so the Framer site and server-rendered pages can use the same classes.</p>
+        </div>
+      </div>
+      <img class="w-full rounded-md border border-fairec-line shadow-[0_30px_70px_rgba(46,51,181,.14)]" src="img/fairec/components.jpg" alt="The Button page: a note on what the audit found, the import line, and live examples of the primary, secondary, subtle and quiet variants." width="2400" height="1500" loading="lazy">
+    </div>
+  </section>
+
+  <section class="border-t border-fairec-line py-sec">
+    <div class="wrap">
+      <h2 class="max-w-[20ch] text-h2 font-geist font-medium text-balance">Six decisions, and what each one costs</h2>
+      <div class="mt-10 overflow-x-auto" tabindex="0" role="region" aria-label="Design decisions and trade-offs">
+        <table class="w-full min-w-[44rem] text-note [&_:is(th,td)]:border-b [&_:is(th,td)]:border-fairec-line [&_:is(th,td)]:py-[.9rem] [&_:is(th,td)]:pr-5 [&_:is(th,td)]:text-left [&_:is(th,td)]:align-top [&_td]:text-fairec-muted [&_tbody_th]:font-semibold [&_thead_th]:text-[.875rem] [&_thead_th]:font-medium [&_thead_th]:text-fairec-muted">
+          <thead><tr><th>Decision</th><th>Why</th><th>Trade-off</th></tr></thead>
+          <tbody>
+            <tr><th>One purple ramp, anchored on the brand colour</th><td>Every purple gets a name and a reason</td><td>Some screens shift slightly in tone</td></tr>
+            <tr><th>The build fails on a contrast miss</th><td>Accessibility cannot depend on someone remembering</td><td>Muted text is darker; hierarchy comes from size and weight</td></tr>
+            <tr><th>Neutral AI scores</th><td>Colour reads as a verdict; people should decide</td><td>Strong scores stand out less; sorting does that job</td></tr>
+            <tr><th>Two type families, fixed sizes in the product</th><td>Four families and fluid sizes made dense screens unpredictable</td><td>Product headings do not scale with the window</td></tr>
+            <tr><th>Plain CSS, with React on top</th><td>The Framer site and non-React code can use it too</td><td>Two layers to maintain and test</td></tr>
+            <tr><th>Native elements first</th><td>The browser handles focus, Escape and the top layer for dialogs</td><td>Fewer visual tricks; less code to own</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-sec">
+    <div class="wrap">
+      <h2 class="max-w-[22ch] text-h2 font-geist font-medium text-balance">What shipped</h2>
+      <ul class="mt-10 grid gap-8 sm:grid-cols-2 xl:grid-cols-4 *:border-t-2 *:border-fairec-purple *:pt-4 [&_b]:mb-[.6rem] [&_b]:block [&_b]:font-geist [&_b]:text-[clamp(2.5rem,5vw,3.5rem)] [&_b]:leading-none [&_b]:font-medium [&_b]:tracking-[-.04em] [&_p]:text-note [&_p]:text-fairec-muted">
+        <li><b>241</b><p>tokens replace 32 app colours, 27 site colours, 18 font sizes, 25 paddings and 15 radii.</p></li>
+        <li><b>30</b><p>React components with framework-free CSS, tested for keyboard and ARIA behaviour.</p></li>
+        <li><b>10</b><p>patterns, from AI evaluation and revealing identity to forms and empty states.</p></li>
+        <li><b>96/96</b><p>colour pairings pass AA in light and dark, on every build.</p></li>
+      </ul>
+      <p class="mt-10 max-w-xl text-lede text-fairec-muted">Plus writing rules for the copy the audit flagged: “Delete job post?” instead of “Are you sure?”, a Copy button instead of “Press the box to copy”, and one verb for sync.</p>
+    </div>
+  </section>
+
+  <section class="border-t border-fairec-line bg-white py-sec">
+    <div class="wrap grid items-start gap-[clamp(2rem,6vw,6rem)] lg:grid-cols-2">
+      <div class="space-y-5">
+        <h2 class="max-w-[19ch] text-h2 font-geist font-medium text-balance">A system is only proven when a team adopts it</h2>
+        <p class="max-w-xl text-lede text-fairec-muted">This one is built and documented, but no Fairec screen runs on it yet. The neutral score and the single reveal confirmation are reasoned decisions that still need recruiters to test them.</p>
+        <h3 class="pt-4 text-[1.125rem] font-semibold">Limitations</h3>
+        <ul class="space-y-2 *:border-l-2 *:border-fairec-line *:py-[.4rem] *:pl-4 *:text-fairec-muted">
+          <li>The product audit comes from its public bundle and login screen, not from use behind the login.</li>
+          <li>Usage counts show how often a colour appears in code, not how often people see it.</li>
+          <li>Independent work. Fairec has not reviewed or endorsed it.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="mb-3 text-[1.125rem] font-semibold">Next steps</h3>
+        <ul class="*:flex *:gap-3 *:border-b *:border-fairec-line *:py-[.8rem] *:text-fairec-muted *:before:mt-1 *:before:size-4 *:before:flex-none *:before:rounded-[3px] *:before:border *:before:border-fairec-muted *:before:content-['']">
+          <li>Test the score meter and reveal flow with five recruiters</li>
+          <li>Migrate the job list end to end and measure before and after</li>
+          <li>Generate a Figma library from the same token source</li>
+          <li>Add visual regression tests for the CSS layer</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <a class="group block bg-ddl-band px-gut py-[clamp(3rem,8vw,6rem)] font-inter text-white" href="design-debt-ledger.html">
+    <span class="mb-3 block font-semibold opacity-80">Next case</span>
+    <strong class="block text-next font-bold transition-transform duration-300 ease-[ease] group-hover:translate-x-[.15em]">Design Debt Ledger</strong>
+  </a>
+</main>
+
+<!-- Footer: the hero turned upside down. Cobalt ground, the volt question and button on top, and the name
+     full-bleed along the bottom, stretched tall and cropped at the bottom edge (--foot-name-h, set below). -->
+<footer class="relative overflow-clip bg-hero-bg text-hero-name">
+  <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-6 px-gut pt-[clamp(3rem,7vw,6rem)] pb-[max(2.2vw,1.25rem)]">
+    <p class="max-w-[20em] font-inter text-[clamp(1.375rem,2.6vw,3rem)] leading-[1.12] tracking-[-.035em] text-volt">Working on a product that has outgrown its first design?</p>
+    <a class="inline-block rounded-full bg-volt px-[1.4em] py-[.7em] font-display text-[clamp(1.25rem,2.2vw,2rem)] font-extrabold text-hero-bg transition-transform duration-200 hover:scale-104 hover:-rotate-3" href="mailto:hello@madsbuciek.com">Say hello!</a>
+  </div>
+  <div class="relative h-(--foot-name-h,24.5vw)" data-foot-name>
+    <p class="absolute inset-x-0 bottom-0 flex origin-bottom justify-between font-display leading-none whitespace-nowrap uppercase select-none" data-text-pressure>Mads Buciek</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/text-pressure.js"></script>
+<script>
+(() => {
+  // The purple ramp from @fairec/tokens. Swatches rise once on load; reduced motion skips it.
+  const ramp = [['25', '#F7F7FE'], ['50', '#F0F0FC'], ['100', '#DDDEF6'], ['200', '#BDBFEE'], ['300', '#9B9EE5'], ['400', '#7A72DD'], ['500', '#5A4FD5'], ['600', '#4A3FC4'], ['700', '#2E33B5'], ['800', '#232690'], ['900', '#171A5E']];
+  const el = document.getElementById('ramp');
+  const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  ramp.forEach(([step, hex], i) => {
+    const li = document.createElement('li');
+    const brand = step === '500';
+    li.className = 'min-w-0';
+    li.innerHTML =
+      `<span class="block h-[clamp(3.5rem,8vw,6rem)] origin-bottom rounded-[3px] border border-black/5${motion ? ' animate-rise' : ''}${brand ? ' ring-2 ring-fairec-ink ring-offset-2 ring-offset-fairec-bg' : ''}" style="background:${hex};animation-delay:${i * 40}ms"></span>` +
+      `<span class="mt-2 block font-geistmono text-[clamp(.625rem,1.2vw,.8125rem)] ${brand ? 'font-medium' : 'text-fairec-muted'}">${step}</span>` +
+      (brand ? `<span class="hidden font-geistmono text-[.75rem] text-fairec-muted sm:block">${hex}</span>` : '');
+    el.append(li);
+  });
+})();
+</script>
+</body>
+</html>
